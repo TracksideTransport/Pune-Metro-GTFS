@@ -84,6 +84,12 @@ check(have == set(stops), f"stops without Marathi name: {set(stops) - have}")
 hs = {r["field_value"] for r in tr if r["field_name"] == "trip_headsign"}
 check({t["trip_headsign"] for t in trips.values()} <= hs, "headsign without Marathi")
 check({r["route_id"] for r in T("routes.txt")} <= {r["record_id"] for r in tr if r["table_name"] == "routes"}, "route without Marathi")
+codes = {s["stop_id"]: s["stop_code"] for s in stops.values()}
+coded = [s for s, c in codes.items() if c]
+check(len(coded) == 30, f"expected 30 coded stops (27 stations + 2 District Court platforms + parent), got {len(coded)}")
+check(all(c == "CVC" for s, c in codes.items() if s.startswith("CVC") and c), "District Court code")
+check(not codes["MAN"] and not codes["CVC_PK"], "Pink stops must not carry invented codes (the Pink chart prints none)")
+print("stop codes:", len(coded), "stops carry one (Pink has none)")
 print("translations:", len(tr), "rows (mr)")
 print("ERRORS:" if errs else "OK: no errors"); [print(" -", e) for e in errs[:30]]
 sys.exit(1 if errs else 0)

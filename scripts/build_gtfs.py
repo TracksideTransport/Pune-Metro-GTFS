@@ -66,6 +66,9 @@ AGENCIES = {
     "PITCMRL": ("Pune Metro Line 3 (PITCMRL)", "https://punerimetro.in", ""),
 }
 AGENCY_OF = {"PURPLE": "MAHAMETRO", "AQUA": "MAHAMETRO", "PINK": "PITCMRL"}
+# Station codes are printed on the Purple/Aqua fare chart (Pink chart prints none, so Pink stops get no code)
+STOP_CODE = {sid: ("CVC" if sid in ("CVC_PU", "CVC_AQ") else sid)
+             for line in ("PURPLE", "AQUA") for sid, *_ in STATIONS[line]}
 DC_PARENT, DC_CHILDREN = "CVC", ("CVC_PU", "CVC_AQ", "CVC_PK")
 SERVICE_ID = "DAILY"
 FEED_START, FEED_END = "20261127", "20271126"
@@ -123,14 +126,14 @@ for line, lst in STATIONS.items():
         stop_pos[sid], stop_line[sid] = (lat, lon), line
         is_dc = sid in DC_CHILDREN
         stops.append({
-            "stop_id": sid, "stop_name": name, "stop_lat": f"{lat:.6f}", "stop_lon": f"{lon:.6f}",
+            "stop_id": sid, "stop_code": STOP_CODE.get(sid, ""), "stop_name": name, "stop_lat": f"{lat:.6f}", "stop_lon": f"{lon:.6f}",
             "zone_id": DC_PARENT if is_dc else sid, "location_type": 0,
             "parent_station": DC_PARENT if is_dc else "",
             "stop_desc": (f"{line.title()} Line platforms" if is_dc
                           else "Also signed Mangalwar Peth" if sid == "MGA" else ""),
         })
 dcl = [stop_pos[c] for c in DC_CHILDREN]
-stops.insert(0, {"stop_id": DC_PARENT, "stop_name": "District Court", "stop_lat": f"{sum(p[0] for p in dcl)/3:.6f}",
+stops.insert(0, {"stop_id": DC_PARENT, "stop_code": "CVC", "stop_name": "District Court", "stop_lat": f"{sum(p[0] for p in dcl)/3:.6f}",
                  "stop_lon": f"{sum(p[1] for p in dcl)/3:.6f}", "zone_id": "", "location_type": 1,
                  "parent_station": "", "stop_desc": "Interchange: Purple, Aqua and Pink lines"})
 
@@ -248,7 +251,7 @@ write("routes.txt", ["route_id", "agency_id", "route_short_name", "route_long_na
       [{"route_id": r, "agency_id": AGENCY_OF[r], "route_short_name": v[1], "route_long_name": v[2],
         "route_type": 1, "route_color": v[3], "route_text_color": v[4], "route_sort_order": i}
        for i, (r, v) in enumerate(ROUTES.items(), 1)])
-write("stops.txt", ["stop_id", "stop_name", "stop_desc", "stop_lat", "stop_lon", "zone_id", "location_type", "parent_station"], stops)
+write("stops.txt", ["stop_id", "stop_code", "stop_name", "stop_desc", "stop_lat", "stop_lon", "zone_id", "location_type", "parent_station"], stops)
 write("calendar.txt", ["service_id", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
                        "start_date", "end_date"],
       [{"service_id": SERVICE_ID, **{d: 1 for d in ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")},

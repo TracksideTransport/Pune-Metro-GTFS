@@ -1,5 +1,5 @@
 {
- "_note": "Marathi text for translations.txt. 'source': pink_fare_chart = official Marathi on the Pink Line fare chart; osm = OSM name:mr tag; manual = added by hand (verify). Edit here, then rebuild.",
+ "_note": "Marathi text for translations.txt. 'source': punemetro_fare_chart_mr = operator's Marathi fare chart (Purple/Aqua); pink_fare_chart = Pink Line fare chart; fare_charts_mr = District Court, qualifier dropped. Edit here, then rebuild. Agency and line names are unverified transliterations.",
  "routes": {
   "PURPLE": {
    "short": "पर्पल लाईन",
@@ -24,120 +24,120 @@
  },
  "stops": {
   "PIM": {
-   "name": "पिंपरी-चिंचवड मनपा भवन",
-   "source": "osm"
+   "name": "पीसीएमसी",
+   "source": "punemetro_fare_chart_mr"
   },
   "STG": {
    "name": "संत तुकाराम नगर",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "BHO": {
    "name": "नाशिक फाटा (भोसरी)",
-   "source": "manual"
+   "source": "punemetro_fare_chart_mr"
   },
   "KWA": {
    "name": "कासारवाडी",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "PGD": {
    "name": "फुगेवाडी",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "DDI": {
    "name": "दापोडी",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "BPI": {
    "name": "बोपोडी",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "KHK": {
    "name": "खडकी",
-   "source": "manual"
+   "source": "punemetro_fare_chart_mr"
   },
   "SJO": {
-   "name": "शिवाजी नगर",
-   "source": "osm"
+   "name": "शिवाजीनगर",
+   "source": "punemetro_fare_chart_mr"
   },
   "CVC_PU": {
    "name": "जिल्हा न्यायालय",
-   "source": "manual"
+   "source": "fare_charts_mr (Purple/Aqua: \"जिल्हा न्यायालय (डिस्ट्रिक्ट कोर्ट)\", Pink: \"जिल्हा न्यायालय, पुणे\"; qualifier dropped)"
   },
   "BPD": {
    "name": "कसबा पेठ",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "MNA": {
-   "name": "महात्मा फुले मंदाई",
-   "source": "osm"
+   "name": "महात्मा फुले मंडई",
+   "source": "punemetro_fare_chart_mr"
   },
   "SGT": {
    "name": "स्वारगेट",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "VNZ": {
    "name": "वनाज",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "AND": {
-   "name": "आनंदनगर",
-   "source": "osm"
+   "name": "आनंद नगर",
+   "source": "punemetro_fare_chart_mr"
   },
   "ICY": {
    "name": "पौड फाटा",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "NST": {
-   "name": "एसएनडीटी कॉलेज",
-   "source": "osm"
+   "name": "एस.एन.डी.टी. कॉलेज",
+   "source": "punemetro_fare_chart_mr"
   },
   "GWC": {
-   "name": "गरवारे महाविद्यालय",
-   "source": "osm"
+   "name": "गरवारे कॉलेज",
+   "source": "punemetro_fare_chart_mr"
   },
   "DGK": {
    "name": "डेक्कन जिमखाना",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "SAN": {
    "name": "छत्रपती संभाजी उद्यान",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "PMC": {
-   "name": "पुणे मनपा स्थानक",
-   "source": "osm"
+   "name": "पीएमसी",
+   "source": "punemetro_fare_chart_mr"
   },
   "CVC_AQ": {
    "name": "जिल्हा न्यायालय",
-   "source": "manual"
+   "source": "fare_charts_mr (Purple/Aqua: \"जिल्हा न्यायालय (डिस्ट्रिक्ट कोर्ट)\", Pink: \"जिल्हा न्यायालय, पुणे\"; qualifier dropped)"
   },
   "MGA": {
-   "name": "आरटीओ पुणे",
-   "source": "manual"
+   "name": "आरटीओ, पुणे",
+   "source": "punemetro_fare_chart_mr"
   },
   "PRS": {
    "name": "पुणे रेल्वे स्टेशन",
-   "source": "manual"
+   "source": "punemetro_fare_chart_mr"
   },
   "RUC": {
    "name": "रुबी हॉल क्लिनिक",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "BUN": {
    "name": "बंड गार्डन",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "YER": {
    "name": "येरवडा",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "KNA": {
    "name": "कल्याणी नगर",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "RAW": {
    "name": "रामवाडी",
-   "source": "osm"
+   "source": "punemetro_fare_chart_mr"
   },
   "MAN": {
    "name": "माण",
@@ -229,7 +229,7 @@
   },
   "CVC_PK": {
    "name": "जिल्हा न्यायालय",
-   "source": "manual"
+   "source": "fare_charts_mr (Purple/Aqua: \"जिल्हा न्यायालय (डिस्ट्रिक्ट कोर्ट)\", Pink: \"जिल्हा न्यायालय, पुणे\"; qualifier dropped)"
   }
  },
  "parent_station": {

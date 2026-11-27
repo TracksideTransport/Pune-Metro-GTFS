@@ -35,11 +35,13 @@ Refresh OSM extracts: `python3 scripts/fetch_osm.py`.
 
 ## Marathi
 `translations.txt` carries Marathi (`mr`) for the two agencies, routes, headsigns, all stop names and stop descriptions (72 rows). English stays the default text (`feed_info.default_lang = en`). The text lives in `data/translations_mr.json`, with a `source` per stop:
-* `pink_fare_chart` (22 stops): the official Marathi printed on the Pink Line fare chart.
-* `osm` (23 stops): the `name:mr` tag in OpenStreetMap. Community-edited, not checked against operator signage.
-* `manual` (7 stops): added by hand. Please verify: Nashik Phata "(भोसरी)" suffix, Khadki (खडकी, no OSM Marathi name), RTO Pune (आरटीओ पुणे, a transliteration; OSM labels this station Mangalwar Peth), Pune Railway Station, and the three District Court platforms (shared name).
-* Agency names (पुणे मेट्रो (महामेट्रो), पुणे मेट्रो लाईन ३ …) are my transliterations.
-* Line names (पर्पल / ॲक्वा / पिंक लाईन) are transliterations of the English branding, not taken from an official Marathi source.
+* `punemetro_fare_chart_mr` (27 stops): the official Marathi on the operator's Marathi fare chart (https://www.punemetrorail.org/fare_chart.aspx, Marathi tab), checked name by name. This replaced earlier OpenStreetMap `name:mr` text, which differed for 7 stations and was wrong for Mahatma Phule Mandai (मंदाई instead of the official मंडई).
+* `pink_fare_chart` (22 stops): the official Marathi on the Pink Line fare chart.
+* District Court (3 platforms): "जिल्हा न्यायालय", the name shared by both charts. The Purple/Aqua chart adds "(डिस्ट्रिक्ट कोर्ट)" and the Pink chart ", पुणे"; those qualifiers are dropped.
+* **Not verified:** the agency names (पुणे मेट्रो (महामेट्रो), पुणे मेट्रो लाईन ३ …) and the line names (पर्पल / ॲक्वा / पिंक लाईन) are transliterations of the English branding; no official Marathi source was found. The stop description "मंगळवार पेठ म्हणूनही ओळखले जाते" for RTO Pune follows the Commuter Guide map, which labels that station Mangalwar Peth.
+
+## Station codes
+`stop_code` holds the three-letter codes printed on the Purple/Aqua fare chart (PIM, STG, ..., RAW). District Court is `CVC` on the parent station and on its Purple and Aqua platforms. Pink Line stops have no code because the Pink chart prints none; the Pink `stop_id`s (MAN, MDC, ...) are this feed's own identifiers, not official codes.
 
 ## License
 Open Data Commons Open Database License (ODbL) 1.0, see `LICENSE`. This is required for the OpenStreetMap-derived shapes and station coordinates (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright), so attribute OpenStreetMap when you use the feed. Timetable and fare facts come from Pune Metro's published material; the ODbL here covers this compilation and does not claim rights over the operator's own content.
