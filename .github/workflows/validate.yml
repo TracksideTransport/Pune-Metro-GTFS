@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 env:
-  GTFS_VALIDATOR_VERSION: 7.1.0
+  GTFS_VALIDATOR_VERSION: 8.0.1
 
 jobs:
   validate:
