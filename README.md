@@ -29,3 +29,6 @@ Refresh OSM extracts: `python3 scripts/fetch_osm.py`.
 * **Pink fares are derived, not read from the chart image.** Slabs ≤2 km ₹12, ≤4 km ₹25, ≤8 km ₹37, ≤12 km ₹43, ≤18 km ₹49, else ₹62, applied to distance along the OSM track. They reproduce every chart cell that was checked by eye; 24 station pairs lie within 150 m of a slab edge (`data/pink_fare_borderline_pairs.json`) and could differ from the printed chart. No fares exist between Pink and Purple/Aqua stations (none published).
 * Shapes are the OSM route-relation geometry (single alignment reused for both directions). Stitched lengths: Purple 16.6 km (official 17.5), Aqua 14.56 km (14.5), Pink 22.7 km (23.3).
 * Station names follow the official fare chart; RTO Pune is also signed "Mangalwar Peth" in OSM.
+
+## License
+Open Data Commons Open Database License (ODbL) 1.0, see `LICENSE`. This is required for the OpenStreetMap-derived shapes and station coordinates (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright), so attribute OpenStreetMap when you use the feed. Timetable and fare facts come from Pune Metro's published material; the ODbL here covers this compilation and does not claim rights over the operator's own content.
