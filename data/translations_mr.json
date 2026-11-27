@@ -1,6 +1,5 @@
 {
  "_note": "Marathi text for translations.txt. 'source': pink_fare_chart = official Marathi on the Pink Line fare chart; osm = OSM name:mr tag; manual = added by hand (verify). Edit here, then rebuild.",
- "agency_name": "पुणे मेट्रो",
  "routes": {
   "PURPLE": {
    "short": "पर्पल लाईन",
@@ -242,5 +241,9 @@
   "CVC_AQ": "ॲक्वा लाईन प्लॅटफॉर्म",
   "CVC_PK": "पिंक लाईन प्लॅटफॉर्म",
   "MGA": "मंगळवार पेठ म्हणूनही ओळखले जाते"
+ },
+ "agency_names": {
+  "MAHAMETRO": "पुणे मेट्रो (महामेट्रो)",
+  "PITCMRL": "पुणे मेट्रो लाईन ३ (पुणे आयटी सिटी मेट्रो रेल लि.)"
  }
 }

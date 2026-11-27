@@ -60,6 +60,12 @@ ROUTES = {  # id: (osm relation Maan->.. / PCMC->.. / Vanaz->.., short, long, co
     "AQUA": (13916710, "Aqua Line", "Vanaz - Ramwadi", "00AEEF", "000000"),
     "PINK": (21872220, "Pink Line", "Maan - District Court", "F91C91", "FFFFFF"),
 }
+# Lines 1 and 2 are run by Maha-Metro; Line 3 by Pune IT City Metro Rail Limited (separate operator and site)
+AGENCIES = {
+    "MAHAMETRO": ("Pune Metro (Maha-Metro)", "https://www.punemetrorail.org", "022-45000800"),
+    "PITCMRL": ("Pune Metro Line 3 (PITCMRL)", "https://punerimetro.in", ""),
+}
+AGENCY_OF = {"PURPLE": "MAHAMETRO", "AQUA": "MAHAMETRO", "PINK": "PITCMRL"}
 DC_PARENT, DC_CHILDREN = "CVC", ("CVC_PU", "CVC_AQ", "CVC_PK")
 SERVICE_ID = "DAILY"
 FEED_START, FEED_END = "20261127", "20271126"
@@ -164,26 +170,14 @@ def pa_fares():
     return out
 
 def pink_fares():
-    slabs = TT["pink_fare_slabs_m"]
-    ch = dict(zip([s for s, *_ in STATIONS["PINK"]], chain["PINK"]))
-    out, borderline = {}, []
-    for o in ch:
-        for d in ch:
-            if o == d:
-                continue
-            dist = abs(ch[o] - ch[d])
-            for limit, price in slabs:
-                if limit is None or dist <= limit:
-                    out[(o, d)] = price
-                    break
-            edges = [l for l, _ in slabs if l]
-            if min(abs(dist - e) for e in edges) < 150:
-                borderline.append((o, d, round(dist)))
-    return out, borderline
+    """Printed Pink Line fare chart (data/fares_pink.csv, read from data/source/fare_chart_pink.png)."""
+    rows = list(csv.reader(open(DATA / "fares_pink.csv")))
+    cols = rows[0][1:]
+    assert cols == [s for s, *_ in STATIONS["PINK"]], "fares_pink.csv stations/order differ from STATIONS"
+    return {(r[0], c): int(v) for r in rows[1:] for c, v in zip(cols, r[1:]) if r[0] != c}
 
 fares = pa_fares()
-pink, pink_borderline = pink_fares()
-fares.update(pink)
+fares.update(pink_fares())
 
 # ---------------------------------------------------------------- trips
 def hms(sec):
@@ -247,11 +241,11 @@ for old in OUT.glob("*.txt"):
     old.unlink()
 
 write("agency.txt", ["agency_id", "agency_name", "agency_url", "agency_timezone", "agency_lang", "agency_phone"],
-      [{"agency_id": "PUNE_METRO", "agency_name": "Pune Metro", "agency_url": "https://www.punemetrorail.org",
-        "agency_timezone": "Asia/Kolkata", "agency_lang": "en", "agency_phone": "022-45000800"}])
+      [{"agency_id": a, "agency_name": n, "agency_url": u, "agency_timezone": "Asia/Kolkata", "agency_lang": "en",
+        "agency_phone": ph} for a, (n, u, ph) in AGENCIES.items()])
 write("routes.txt", ["route_id", "agency_id", "route_short_name", "route_long_name", "route_type",
                      "route_color", "route_text_color", "route_sort_order"],
-      [{"route_id": r, "agency_id": "PUNE_METRO", "route_short_name": v[1], "route_long_name": v[2],
+      [{"route_id": r, "agency_id": AGENCY_OF[r], "route_short_name": v[1], "route_long_name": v[2],
         "route_type": 1, "route_color": v[3], "route_text_color": v[4], "route_sort_order": i}
        for i, (r, v) in enumerate(ROUTES.items(), 1)])
 write("stops.txt", ["stop_id", "stop_name", "stop_desc", "stop_lat", "stop_lon", "zone_id", "location_type", "parent_station"], stops)
@@ -266,10 +260,11 @@ write("shapes.txt", ["shape_id", "shape_pt_lat", "shape_pt_lon", "shape_pt_seque
       [{"shape_id": s, "shape_pt_lat": f"{p[0]:.6f}", "shape_pt_lon": f"{p[1]:.6f}", "shape_pt_sequence": i,
         "shape_dist_traveled": f"{cm:.1f}"} for s, p, i, cm in shape_rows])
 
+fare_agency = lambda stop_id: AGENCY_OF[stop_line[stop_id]]  # the operator of the origin stop sells the ticket
 prices = sorted(set(fares.values()))
 write("fare_attributes.txt", ["fare_id", "price", "currency_type", "payment_method", "transfers", "agency_id"],
-      [{"fare_id": f"INR_{p}", "price": f"{p:.2f}", "currency_type": "INR", "payment_method": 1, "transfers": "",
-        "agency_id": "PUNE_METRO"} for p in prices])
+      [{"fare_id": f"{a}_{p}", "price": f"{p:.2f}", "currency_type": "INR", "payment_method": 1, "transfers": "",
+        "agency_id": a} for a, p in sorted({(fare_agency(o), p) for (o, _d), p in fares.items()})])
 zone = {s["stop_id"]: s["zone_id"] for s in stops if s["location_type"] == 0}
 seen, rules = set(), []
 for (o, d), p in sorted(fares.items()):
@@ -277,7 +272,7 @@ for (o, d), p in sorted(fares.items()):
     if key in seen or key[0] == key[1]:
         continue
     seen.add(key)
-    rules.append({"fare_id": f"INR_{p}", "route_id": "", "origin_id": key[0], "destination_id": key[1]})
+    rules.append({"fare_id": f"{fare_agency(o)}_{p}", "route_id": "", "origin_id": key[0], "destination_id": key[1]})
 write("fare_rules.txt", ["fare_id", "route_id", "origin_id", "destination_id"], rules)
 # Marathi translations (data/translations_mr.json is the editable source)
 MR = json.load(open(DATA / "translations_mr.json", encoding="utf-8"))
@@ -285,7 +280,8 @@ tr = []
 def add(table, field, text, record_id="", field_value=""):
     tr.append({"table_name": table, "field_name": field, "language": "mr", "translation": text,
                "record_id": record_id, "record_sub_id": "", "field_value": field_value})
-add("agency", "agency_name", MR["agency_name"], "PUNE_METRO")
+for aid, text in MR["agency_names"].items():
+    add("agency", "agency_name", text, aid)
 for rid, v in MR["routes"].items():
     add("routes", "route_short_name", v["short"], rid)
     add("routes", "route_long_name", v["long"], rid)
@@ -300,25 +296,19 @@ write("translations.txt", ["table_name", "field_name", "language", "translation"
 write("attributions.txt", ["attribution_id", "organization_name", "is_producer", "is_operator", "is_authority", "attribution_url"],
       [{"attribution_id": "osm", "organization_name": "OpenStreetMap contributors (track geometry and station coordinates, ODbL)",
         "is_producer": 1, "is_operator": 0, "is_authority": 0, "attribution_url": "https://www.openstreetmap.org/copyright"},
-       {"attribution_id": "mahametro", "organization_name": "Pune Metro (timetables and fare charts)", "is_producer": 0,
-        "is_operator": 1, "is_authority": 0, "attribution_url": "https://www.punemetrorail.org"}])
+       {"attribution_id": "mahametro", "organization_name": "Maharashtra Metro Rail Corporation Limited (Maha-Metro): Lines 1 and 2 timetable and fare chart",
+        "is_producer": 0, "is_operator": 1, "is_authority": 0, "attribution_url": "https://www.punemetrorail.org"},
+       {"attribution_id": "pitcmrl", "organization_name": "Pune IT City Metro Rail Limited (PITCMRL): Line 3 timetable and fare chart",
+        "is_producer": 0, "is_operator": 1, "is_authority": 0, "attribution_url": "https://punerimetro.in"}])
 write("feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "default_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
-      [{"feed_publisher_name": "Pune Metro GTFS (unofficial)", "feed_publisher_url": "https://www.punemetrorail.org",
+      [{"feed_publisher_name": "Pune Metro GTFS (unofficial)", "feed_publisher_url": "https://github.com/TracksideTransport/Pune-Metro-GTFS",
         "feed_lang": "en", "default_lang": "en", "feed_start_date": FEED_START, "feed_end_date": FEED_END, "feed_version": "2026-11-27",
-        "feed_contact_url": "https://www.punemetrorail.org"}])
+        "feed_contact_url": "https://github.com/TracksideTransport/Pune-Metro-GTFS/issues"}])
 
 with zipfile.ZipFile(ROOT / "pune-metro-gtfs.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(OUT.glob("*.txt")):
         z.write(f, f.name)
 
-# side outputs for review
-json.dump(sorted(map(list, pink_borderline)), open(DATA / "pink_fare_borderline_pairs.json", "w"))
-with open(DATA / "fares_pink.csv", "w", newline="") as f:
-    ids = [s for s, *_ in STATIONS["PINK"]]
-    w = csv.writer(f); w.writerow(["from\\to"] + ids)
-    for o in ids:
-        w.writerow([o] + [0 if o == d else pink[(o, d)] for d in ids])
 print(f"stops={len(stops)} trips={len(trips)} stop_times={len(stop_times)} shapes={len(shape_rows)} "
       f"fare_rules={len(rules)} prices={prices}")
 print("shape km:", {k: round(v / 1000, 2) for k, v in shape_len.items()})
-print("pink pairs within 150 m of a fare-slab edge:", len(pink_borderline) // 2, "(unordered)")

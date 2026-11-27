@@ -1,3 +1,4 @@
 attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url
 osm,"OpenStreetMap contributors (track geometry and station coordinates, ODbL)",1,0,0,https://www.openstreetmap.org/copyright
-mahametro,Pune Metro (timetables and fare charts),0,1,0,https://www.punemetrorail.org
+mahametro,Maharashtra Metro Rail Corporation Limited (Maha-Metro): Lines 1 and 2 timetable and fare chart,0,1,0,https://www.punemetrorail.org
+pitcmrl,Pune IT City Metro Rail Limited (PITCMRL): Line 3 timetable and fare chart,0,1,0,https://punerimetro.in

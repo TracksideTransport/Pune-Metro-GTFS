@@ -1,2 +1,3 @@
 agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone
-PUNE_METRO,Pune Metro,https://www.punemetrorail.org,Asia/Kolkata,en,022-45000800
+MAHAMETRO,Pune Metro (Maha-Metro),https://www.punemetrorail.org,Asia/Kolkata,en,022-45000800
+PITCMRL,Pune Metro Line 3 (PITCMRL),https://punerimetro.in,Asia/Kolkata,en,
