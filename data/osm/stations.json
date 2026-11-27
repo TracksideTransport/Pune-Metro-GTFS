@@ -1,0 +1,3925 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-27T17:07:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 343304315,
+  "lat": 18.5288773,
+  "lon": 73.8744146,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:housenumber": "Near Jahangir Hospital",
+    "addr:street": "Sassoon Marg",
+    "internet_access": "wlan",
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:hi": "पुणे जंक्शन",
+    "name:mr": "पुणे जंक्शन",
+    "name:ta": "पुणे जंक्शन",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "PUNE",
+    "ref": "PUNE",
+    "short_name": "Pune Jn.",
+    "short_name:hi": "पुणे जं",
+    "short_name:mr": "पुणे जं",
+    "short_name:ta": "पुणे जं",
+    "train": "yes",
+    "wikidata": "Q3632576"
+  }
+},
+{
+  "type": "node",
+  "id": 691259390,
+  "lat": 18.6080927,
+  "lon": 73.8208678,
+  "tags": {
+    "internet_access": "no",
+    "name": "Kasarwadi",
+    "name:mr": "कासारवाडी",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KSWD",
+    "train": "yes",
+    "wikidata": "Q15234068",
+    "wikipedia": "en:Kasarwadi railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 763549837,
+  "lat": 18.5325915,
+  "lon": 73.8513115,
+  "tags": {
+    "internet_access": "no",
+    "name": "Shivajinagar",
+    "name:mr": "शिवाजीनगर",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SVJR",
+    "train": "yes",
+    "wikidata": "Q14475834",
+    "wikimedia_commons": "File:Shivajinagar Pune railway station illuminated.jpg",
+    "wikipedia": "en:Shivajinagar railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2194045720,
+  "lat": 18.5038889,
+  "lon": 73.8076730,
+  "tags": {
+    "AND_a_nosr_p": "10005645",
+    "name": "Kothrud",
+    "name:en": "Kothrud",
+    "name:mr": "कोथरूड",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "postal_code": "411038",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "Kothrud",
+    "source": "AND",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797308,
+  "lat": 18.5281480,
+  "lon": 73.8939317,
+  "tags": {
+    "internet_access": "no",
+    "name": "Ghorpuri",
+    "name:mr": "घोरपडी",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "GPR",
+    "train": "yes",
+    "wikidata": "Q18125106"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797395,
+  "lat": 18.5290793,
+  "lon": 73.8740372,
+  "tags": {
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:mr": "पुणे जंक्शन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797414,
+  "lat": 18.5291657,
+  "lon": 73.8733305,
+  "tags": {
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:mr": "पुणे जंक्शन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797442,
+  "lat": 18.5293602,
+  "lon": 73.8733199,
+  "tags": {
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:mr": "पुणे जंक्शन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "3",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797444,
+  "lat": 18.5293700,
+  "lon": 73.8726619,
+  "tags": {
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:mr": "पुणे जंक्शन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "4",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797462,
+  "lat": 18.5294921,
+  "lon": 73.8726591,
+  "tags": {
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:mr": "पुणे जंक्शन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "5",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2257797466,
+  "lat": 18.5295147,
+  "lon": 73.8726562,
+  "tags": {
+    "name": "Pune Junction",
+    "name:en": "Pune Junction",
+    "name:mr": "पुणे जंक्शन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "6",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2270270792,
+  "lat": 18.5325687,
+  "lon": 73.8513783,
+  "tags": {
+    "name": "Shivajinagar",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2270270796,
+  "lat": 18.5326241,
+  "lon": 73.8515102,
+  "tags": {
+    "name": "Shivajinagar",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2270270859,
+  "lat": 18.5640316,
+  "lon": 73.8402372,
+  "tags": {
+    "name": "Khadki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2270270860,
+  "lat": 18.5640992,
+  "lon": 73.8403491,
+  "tags": {
+    "name": "Khadki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308145,
+  "lat": 18.5814553,
+  "lon": 73.8327093,
+  "tags": {
+    "name": "Dapodi",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308147,
+  "lat": 18.5814473,
+  "lon": 73.8326856,
+  "tags": {
+    "internet_access": "no",
+    "name": "Dapodi",
+    "network": "Pune Metro",
+    "operator": "Central Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DAPD",
+    "train": "yes",
+    "wikidata": "Q15212786",
+    "wikipedia": "en:Dapodi railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308277,
+  "lat": 18.6229526,
+  "lon": 73.8025117,
+  "tags": {
+    "internet_access": "no",
+    "name": "Pimpri",
+    "name:azb": "پیمپری",
+    "name:be": "Пімпры",
+    "name:de": "Pimpri",
+    "name:el": "Πίμπρι",
+    "name:en": "Pimpri",
+    "name:es": "Pimpri",
+    "name:hi": "पिंपरी",
+    "name:ks": "پمپری",
+    "name:mr": "पिंपरी",
+    "name:sr": "Пимпри",
+    "name:uk": "Пімпрі",
+    "name:ur": "پمپری",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "PMP",
+    "train": "yes",
+    "wikidata": "Q7194727",
+    "wikipedia": "en:Pimpri railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308544,
+  "lat": 18.6403548,
+  "lon": 73.7917128,
+  "tags": {
+    "internet_access": "no",
+    "name": "Chinchwad",
+    "name:azb": "چینچواد",
+    "name:be": "Чынчвад",
+    "name:el": "Τσιντσβάντ",
+    "name:es": "Chinchwad",
+    "name:fa": "چینچواد",
+    "name:ks": "چنچواڑ",
+    "name:mr": "चिंचवड",
+    "name:sr": "Чинчвад",
+    "name:uk": "Чинчвад",
+    "name:ur": "چنچواڑ",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "CCH",
+    "train": "yes",
+    "wikidata": "Q5100317",
+    "wikipedia": "en:Chinchwad railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308802,
+  "lat": 18.6486364,
+  "lon": 73.7647160,
+  "tags": {
+    "addr:city": "pimpri chinhwad",
+    "addr:housenumber": "ganga nagar road",
+    "addr:postcode": "411044",
+    "addr:street": "pradhikaran, nigdi",
+    "description": "Akurdi Railway Station, pradhikaran,nigdi,pune",
+    "internet_access": "no",
+    "name": "Akurdi",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "AKRD",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q15178790",
+    "wikipedia": "en:Akurdi railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308807,
+  "lat": 18.6485335,
+  "lon": 73.7645099,
+  "tags": {
+    "name": "Akurdi",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2539975310,
+  "lat": 18.5269670,
+  "lon": 73.9278252,
+  "tags": {
+    "internet_access": "no",
+    "name": "Hadapsar",
+    "name:hi": "हड़पसर",
+    "name:mr": "हडपसर",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "HDP",
+    "train": "yes",
+    "wikidata": "Q18125398",
+    "wikipedia": "en:Hadapsar railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2868690836,
+  "lat": 18.4957595,
+  "lon": 73.8133582,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "light_rail": "yes",
+    "name": "Gandhibhavan Corner",
+    "name:mr": "गांधीभवन कॉर्नर",
+    "public_transport": "stop_position",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573156998,
+  "lat": 18.5214219,
+  "lon": 73.8595565,
+  "tags": {
+    "name": "कसबा पेठ",
+    "name:en": "Kasba Peth",
+    "name:mr": "कसबा पेठ",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573167932,
+  "lat": 18.5072121,
+  "lon": 73.8052260,
+  "tags": {
+    "layer": "2",
+    "name": "Vanaz",
+    "name:mr": "वनाज",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573167958,
+  "lat": 18.5088937,
+  "lon": 73.8221601,
+  "tags": {
+    "layer": "2",
+    "name": "Paud Phata",
+    "name:mr": "पौड फाटा",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573167970,
+  "lat": 18.5073730,
+  "lon": 73.8287717,
+  "tags": {
+    "layer": "2",
+    "name": "SNDT College",
+    "name:mr": "एसएनडीटी कॉलेज",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573167974,
+  "lat": 18.5120038,
+  "lon": 73.8380406,
+  "tags": {
+    "layer": "2",
+    "name": "Garware College",
+    "name:mr": "गरवारे महाविद्यालय",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573167997,
+  "lat": 18.5095883,
+  "lon": 73.8140732,
+  "tags": {
+    "layer": "2",
+    "name": "Anandnagar",
+    "name:mr": "आनंदनगर",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5600783881,
+  "lat": 18.5921680,
+  "lon": 73.7377152,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "name:hi": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "name:mr": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "official_name:en": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "official_name:hi": "श्री शिवछत्रपती शिवाजी महाराज चौक",
+    "official_name:mr": "श्री शिवछत्रपती शिवाजी महाराज चौक",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5600784546,
+  "lat": 18.5590721,
+  "lon": 73.7910385,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Gaon",
+    "name:en": "Baner Gaon",
+    "name:mr": "बाणेर गाव",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5600784592,
+  "lat": 18.5303499,
+  "lon": 73.8491531,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Shivajinagar",
+    "name:en": "Shivajinagar",
+    "name:hi": "शिवाजीनगर",
+    "name:mr": "शिवाजीनगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6586637275,
+  "lat": 18.6484952,
+  "lon": 73.7644769,
+  "tags": {
+    "name": "Akurdi",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6586637279,
+  "lat": 18.5814399,
+  "lon": 73.8326640,
+  "tags": {
+    "name": "Dapodi",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7609970260,
+  "lat": 18.5899376,
+  "lon": 73.7577289,
+  "tags": {
+    "layer": "3",
+    "name": "Wakad Chowk",
+    "name:en": "Wakad Chowk",
+    "name:hi": "वाकड चौक",
+    "name:mr": "वाकड चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584959,
+  "lat": 18.5304297,
+  "lon": 73.8487146,
+  "tags": {
+    "construction": "station",
+    "name": "Shivajinagar",
+    "name:en": "Shivajinagar",
+    "name:hi": "शिवाजीनगर",
+    "name:mr": "शिवाजीनगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584963,
+  "lat": 18.5911058,
+  "lon": 73.8311472,
+  "tags": {
+    "name": "Phugewadi",
+    "name:mr": "फुगेवाडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584964,
+  "lat": 18.5797092,
+  "lon": 73.7615418,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+    "name:en": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+    "name:hi": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "name:mr": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142007969"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584965,
+  "lat": 18.5881015,
+  "lon": 73.7028954,
+  "tags": {
+    "layer": "3",
+    "name": "Maan Bus Depot",
+    "name:en": "Maan Bus Depot",
+    "name:hi": "मान बस डेपो",
+    "name:mr": "माण बस डेपो",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993574"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584968,
+  "lat": 18.5164257,
+  "lon": 73.8444580,
+  "tags": {
+    "layer": "2",
+    "name": "Deccan Gymkhana",
+    "name:mr": "डेक्कन जिमखाना",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584969,
+  "lat": 18.5502871,
+  "lon": 73.8458072,
+  "tags": {
+    "construction": "station",
+    "construction:railway": "station",
+    "layer": "2",
+    "name": "Range Hills",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584973,
+  "lat": 18.5792129,
+  "lon": 73.6880159,
+  "tags": {
+    "layer": "3",
+    "name": "Maan",
+    "name:en": "Maan",
+    "name:hi": "मान",
+    "name:mr": "माण",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141988965"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584975,
+  "lat": 18.5837649,
+  "lon": 73.8337656,
+  "tags": {
+    "name": "Dapodi",
+    "name:mr": "दापोडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121140110"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584980,
+  "lat": 18.5227443,
+  "lon": 73.8533499,
+  "tags": {
+    "name": "PMC Bhavan",
+    "name:mr": "पुणे मनपा स्थानक",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "PMC",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584983,
+  "lat": 18.5941952,
+  "lon": 73.7092228,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 2",
+    "name:en": "Hinjawadi Phase 2 Circle 2",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल २",
+    "name:mr": "हिंजवडी फेज २ सर्कल २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle II",
+    "official_name:en": "Hinjawadi Phase II - Circle II",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल २",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल २",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993653"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584984,
+  "lat": 18.5327176,
+  "lon": 73.8777486,
+  "tags": {
+    "layer": "2",
+    "name": "Ruby Hall Clinic",
+    "name:mr": "रुबी हॉल क्लिनिक",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "RUC",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121161769"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597685,
+  "lat": 18.5267201,
+  "lon": 73.8577478,
+  "tags": {
+    "name": "District Court (Aqua Line)",
+    "name:mr": "जिल्हा न्यायालय",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597688,
+  "lat": 18.5840185,
+  "lon": 73.6948179,
+  "tags": {
+    "layer": "3",
+    "name": "Maan MIDC Circle - Phase 2",
+    "name:en": "Maan MIDC Circle - Phase 2",
+    "name:hi": "माण एमआयडीसी सर्कल - फेज़ २",
+    "name:mr": "मान एमआयडीसी सर्कल - फेज २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Maan MIDC Circle - Phase II",
+    "official_name:en": "Maan MIDC Circle - Phase II",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993503"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597690,
+  "lat": 18.6145248,
+  "lon": 73.8157455,
+  "tags": {
+    "name": "Sant Tukaram Nagar",
+    "name:mr": "संत तुकाराम नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Pune Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597693,
+  "lat": 18.5492369,
+  "lon": 73.9058662,
+  "tags": {
+    "construction": "station",
+    "name": "Kalyani Nagar Station",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597694,
+  "lat": 18.5128979,
+  "lon": 73.8570097,
+  "tags": {
+    "name:en": "Mahatma Phule Mandai",
+    "name:mr": "महात्मा फुले मंदाई",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "old_name": "Mandai मंडई",
+    "operator": "MahaMetro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q130381236",
+    "wikipedia": "en:Mandai metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597695,
+  "lat": 18.5330060,
+  "lon": 73.8414867,
+  "tags": {
+    "name": "Agriculture College",
+    "name:en": "Agriculture College",
+    "name:mr": "कृषि महाविद्यालय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141989122"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597696,
+  "lat": 18.5965900,
+  "lon": 73.7171607,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 1",
+    "name:en": "Hinjawadi Phase 2 Circle 1",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल १",
+    "name:mr": "हिंजवडी फेज २ सर्कल १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle I",
+    "official_name:en": "Hinjawadi Phase II - Circle I",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल १",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल १",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993708"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597699,
+  "lat": 18.5996201,
+  "lon": 73.8272644,
+  "tags": {
+    "name": "Kasarwadi",
+    "name:mr": "कासारवाडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597700,
+  "lat": 18.5363707,
+  "lon": 73.8366919,
+  "tags": {
+    "construction": "station",
+    "construction:railway": "station",
+    "name": "Bhosalenagar RBI",
+    "name:en": "Bhosalenagar RBI",
+    "name:hi": "भोसलेनगर आरबीआय",
+    "name:mr": "भोसलेनगर आरबीआय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597702,
+  "lat": 18.5902986,
+  "lon": 73.7575587,
+  "tags": {
+    "name": "Wakad Chowk",
+    "name:en": "Wakad Chowk",
+    "name:hi": "वाकड चौक",
+    "name:mr": "वाकड चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142007073"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597706,
+  "lat": 18.6093030,
+  "lon": 73.8200965,
+  "tags": {
+    "name": "Nashik Phata",
+    "name:mr": "नाशिक फाटा",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Pune Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597709,
+  "lat": 18.5081264,
+  "lon": 73.7929525,
+  "tags": {
+    "layer": "2",
+    "name": "Kothrud Bus Depot",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597710,
+  "lat": 18.4997453,
+  "lon": 73.8574604,
+  "tags": {
+    "name": "Swargate",
+    "name:en": "Swargate",
+    "name:hi": "स्वारगेट",
+    "name:mr": "स्वारगेट",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "Swargate",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q130381241",
+    "wikipedia": "en:Swargate metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597711,
+  "lat": 18.5696611,
+  "lon": 73.8381029,
+  "tags": {
+    "name": "Bopodi",
+    "name:mr": "बोपोडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121140108"
+  }
+},
+{
+  "type": "node",
+  "id": 9572608811,
+  "lat": 18.5119737,
+  "lon": 73.8380616,
+  "tags": {
+    "layer": "2",
+    "name": "Garware College",
+    "name:mr": "गरवारे महाविद्यालय",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572650829,
+  "lat": 18.5071744,
+  "lon": 73.8052269,
+  "tags": {
+    "layer": "2",
+    "name": "Vanaz",
+    "name:mr": "वनाज",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572650850,
+  "lat": 18.5095528,
+  "lon": 73.8140793,
+  "tags": {
+    "layer": "2",
+    "name": "Anandnagar",
+    "name:mr": "आनंदनगर",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572650877,
+  "lat": 18.5088771,
+  "lon": 73.8221254,
+  "tags": {
+    "layer": "2",
+    "name": "Paud Phata",
+    "name:mr": "पौड फाटा",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572650936,
+  "lat": 18.5073410,
+  "lon": 73.8287889,
+  "tags": {
+    "layer": "2",
+    "name": "SNDT College",
+    "name:mr": "एसएनडीटी कॉलेज",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921031,
+  "lat": 18.6293030,
+  "lon": 73.8032748,
+  "tags": {
+    "layer": "2",
+    "name": "PCMC Bhavan",
+    "name:mr": "पिंपरी-चिंचवड मनपा भवन",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921032,
+  "lat": 18.6293297,
+  "lon": 73.8033009,
+  "tags": {
+    "layer": "2",
+    "name": "PCMC Bhavan",
+    "name:mr": "पिंपरी-चिंचवड मनपा भवन",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921037,
+  "lat": 18.5911009,
+  "lon": 73.8311280,
+  "tags": {
+    "layer": "4",
+    "name": "Phugewadi",
+    "name:mr": "फुगेवाडी",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921040,
+  "lat": 18.6145360,
+  "lon": 73.8157578,
+  "tags": {
+    "layer": "2",
+    "name": "Sant Tukaram Nagar",
+    "name:mr": "संत तुकाराम नगर",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921043,
+  "lat": 18.5996141,
+  "lon": 73.8272445,
+  "tags": {
+    "layer": "2",
+    "name": "Kasarwadi",
+    "name:mr": "कासारवाडी",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921058,
+  "lat": 18.5911120,
+  "lon": 73.8311642,
+  "tags": {
+    "layer": "4",
+    "name": "Phugewadi",
+    "name:mr": "फुगेवाडी",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921062,
+  "lat": 18.5996273,
+  "lon": 73.8272797,
+  "tags": {
+    "layer": "2",
+    "name": "Kasarwadi",
+    "name:mr": "कासारवाडी",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921098,
+  "lat": 18.6092941,
+  "lon": 73.8200813,
+  "tags": {
+    "layer": "2",
+    "name": "Nashik Phata",
+    "name:mr": "नाशिक फाटा",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921112,
+  "lat": 18.6145120,
+  "lon": 73.8157295,
+  "tags": {
+    "layer": "2",
+    "name": "Sant Tukaram Nagar",
+    "name:mr": "संत तुकाराम नगर",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9572921115,
+  "lat": 18.6093152,
+  "lon": 73.8201121,
+  "tags": {
+    "layer": "2",
+    "name": "Nashik Phata",
+    "name:mr": "नाशिक फाटा",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243853,
+  "lat": 18.5071853,
+  "lon": 73.8051948,
+  "tags": {
+    "name": "Vanaz",
+    "name:mr": "वनाज",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "VNZ",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243854,
+  "lat": 18.5095724,
+  "lon": 73.8140749,
+  "tags": {
+    "name": "Anandnagar",
+    "name:mr": "आनंदनगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "AND",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243855,
+  "lat": 18.5088850,
+  "lon": 73.8221440,
+  "tags": {
+    "name": "Paud Phata",
+    "name:mr": "पौड फाटा",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "old_name": "Ideal Colony",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "Paud Phata",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243856,
+  "lat": 18.5073567,
+  "lon": 73.8287815,
+  "tags": {
+    "name": "SNDT College",
+    "name:mr": "एसएनडीटी कॉलेज",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "old_name": "Nalstop",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NST",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243857,
+  "lat": 18.5119886,
+  "lon": 73.8380505,
+  "tags": {
+    "name": "Garware College",
+    "name:mr": "गरवारे महाविद्यालय",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "GWC",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10060420565,
+  "lat": 18.5641962,
+  "lon": 73.7802278,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Balewadi Phata",
+    "name:en": "Balewadi Phata",
+    "name:mr": "बालेवाडी फाटा",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10060435527,
+  "lat": 18.5550085,
+  "lon": 73.7980164,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Pashan Link Road",
+    "name:en": "Baner Pashan Link Road",
+    "name:hi": "बाणेर पाषाण लिंक रोड",
+    "name:mr": "बाणेर पाषाण लिंक रोड",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10214268972,
+  "lat": 18.6293185,
+  "lon": 73.8032857,
+  "tags": {
+    "name": "Pimpri Chinchwad Municipal Corporation (PCMC)",
+    "name:mr": "पिंपरी-चिंचवड मनपा भवन",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10290669183,
+  "lat": 18.5701432,
+  "lon": 73.7748765,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Balewadi High Street",
+    "name:en": "Balewadi High Street",
+    "name:hi": "बालेवाडी हाय स्ट्रीट",
+    "name:mr": "बालेवाडी हाय स्ट्रीट",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10290669201,
+  "lat": 18.5742030,
+  "lon": 73.7722083,
+  "tags": {
+    "layer": "3",
+    "name": "R K Laxman Museum Balewadi",
+    "name:en": "R K Laxman Museum Balewadi",
+    "name:hi": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "name:mr": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10290675315,
+  "lat": 18.5750830,
+  "lon": 73.7665033,
+  "tags": {
+    "layer": "3",
+    "name": "Mitcon Balewadi",
+    "name:en": "Mitcon Balewadi",
+    "name:hi": "मिटकॉन बालेवाडी",
+    "name:mr": "मिटकॉन बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510270,
+  "lat": 18.5321548,
+  "lon": 73.8496014,
+  "tags": {
+    "layer": "-2",
+    "name": "Shivaji Nagar",
+    "name:en": "Shivaji Nagar",
+    "name:hi": "शिवाजी नगर",
+    "name:mr": "शिवाजी नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510271,
+  "lat": 18.5321720,
+  "lon": 73.8496602,
+  "tags": {
+    "name": "Shivaji Nagar",
+    "name:en": "Shivaji Nagar",
+    "name:hi": "शिवाजी नगर",
+    "name:mr": "शिवाजी नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121139922",
+    "wikipedia": "en:Shivaji Nagar metro station (Pune)"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510272,
+  "lat": 18.5321825,
+  "lon": 73.8497260,
+  "tags": {
+    "layer": "-2",
+    "name": "Shivaji Nagar",
+    "name:en": "Shivaji Nagar",
+    "name:hi": "शिवाजी नगर",
+    "name:mr": "शिवाजी नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510273,
+  "lat": 18.5267307,
+  "lon": 73.8568880,
+  "tags": {
+    "layer": "2",
+    "name": "District Court",
+    "name:fr": "Cour civile",
+    "name:mr": "जिल्हा न्यायालय",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510274,
+  "lat": 18.5267856,
+  "lon": 73.8568986,
+  "tags": {
+    "name": "District Court (Purple Line)",
+    "name:en": "District Court",
+    "name:mr": "जिल्हा न्यायालय",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "CVC",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510275,
+  "lat": 18.5268495,
+  "lon": 73.8569149,
+  "tags": {
+    "layer": "2",
+    "name": "District Court",
+    "name:en": "District Court",
+    "name:mr": "जिल्हा न्यायालय",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527711,
+  "lat": 18.5327068,
+  "lon": 73.8777633,
+  "tags": {
+    "layer": "2",
+    "name": "Ruby Hall Clinic",
+    "name:mr": "रुबी हॉल क्लिनिक",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527712,
+  "lat": 18.5327359,
+  "lon": 73.8777309,
+  "tags": {
+    "layer": "2",
+    "name": "Ruby Hall Clinic",
+    "name:mr": "रुबी हॉल क्लिनिक",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527713,
+  "lat": 18.5297234,
+  "lon": 73.8725970,
+  "tags": {
+    "name": "Pune Railway Station",
+    "name:mr": "पुणे रेल्वे स्टेशन",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527714,
+  "lat": 18.5297781,
+  "lon": 73.8725976,
+  "tags": {
+    "name": "Pune Railway Station",
+    "name:mr": "पुणे रेल्वे स्टेशन",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527715,
+  "lat": 18.5301041,
+  "lon": 73.8650537,
+  "tags": {
+    "layer": "2",
+    "name": "Mangalwar Peth",
+    "name:en": "Mangalwar Peth",
+    "name:mr": "मंगळवार पेठ",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527716,
+  "lat": 18.5300520,
+  "lon": 73.8650583,
+  "tags": {
+    "layer": "2",
+    "name": "Mangalwar Peth",
+    "name:en": "Mangalwar Peth",
+    "name:mr": "मंगळवार पेठ",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527717,
+  "lat": 18.5196592,
+  "lon": 73.8469712,
+  "tags": {
+    "layer": "2",
+    "name": "Chhatrapati Sambhaji Udyan",
+    "name:mr": "छत्रपती संभाजी उद्यान",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527718,
+  "lat": 18.5200806,
+  "lon": 73.8473830,
+  "tags": {
+    "name": "Chhatrapati Sambhaji Udyan",
+    "name:mr": "छत्रपती संभाजी उद्यान",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SAN",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527719,
+  "lat": 18.5205306,
+  "lon": 73.8478130,
+  "tags": {
+    "layer": "2",
+    "name": "Chhatrapati Sambhaji Udyan",
+    "name:mr": "छत्रपती संभाजी उद्यान",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527720,
+  "lat": 18.5264139,
+  "lon": 73.8575569,
+  "tags": {
+    "layer": "2",
+    "name": "District Court (Aqua Line)",
+    "name:fr": "Cour civile",
+    "name:mr": "जिल्हा न्यायालय",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527721,
+  "lat": 18.5272205,
+  "lon": 73.8580784,
+  "tags": {
+    "layer": "2",
+    "name": "District Court (Aqua Line)",
+    "name:mr": "जिल्हा न्यायालय",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527722,
+  "lat": 18.5224972,
+  "lon": 73.8528226,
+  "tags": {
+    "layer": "2",
+    "name": "PMC Bhavan",
+    "name:mr": "पुणे मनपा स्थानक",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527723,
+  "lat": 18.5229358,
+  "lon": 73.8537626,
+  "tags": {
+    "layer": "2",
+    "name": "PMC Bhavan",
+    "name:mr": "पुणे मनपा स्थानक",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527724,
+  "lat": 18.5164682,
+  "lon": 73.8444257,
+  "tags": {
+    "layer": "2",
+    "name": "Deccan Gymkhana",
+    "name:mr": "डेक्कन जिमखाना",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527725,
+  "lat": 18.5164485,
+  "lon": 73.8444458,
+  "tags": {
+    "name": "Deccan Gymkhana",
+    "name:mr": "डेक्कन जिमखाना",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DGK",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11098847799,
+  "lat": 18.5837471,
+  "lon": 73.8337957,
+  "tags": {
+    "name": "Dapodi",
+    "name:mr": "दापोडी",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11098847804,
+  "lat": 18.5691669,
+  "lon": 73.8383146,
+  "tags": {
+    "name": "Bopodi",
+    "name:mr": "बोपोडी",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11098863084,
+  "lat": 18.5701403,
+  "lon": 73.8378981,
+  "tags": {
+    "name": "Bopodi",
+    "name:mr": "बोपोडी",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11098863102,
+  "lat": 18.5837325,
+  "lon": 73.8337538,
+  "tags": {
+    "name": "Dapodi",
+    "name:mr": "दापोडी",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340494,
+  "lat": 18.5573419,
+  "lon": 73.9089798,
+  "tags": {
+    "layer": "2",
+    "name": "Ramwadi",
+    "name:en": "Ramwadi",
+    "name:mr": "रामवाडी",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340647,
+  "lat": 18.5405990,
+  "lon": 73.8834176,
+  "tags": {
+    "layer": "2",
+    "name": "Bund Garden",
+    "name:mr": "बंड गार्डन",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340648,
+  "lat": 18.5405802,
+  "lon": 73.8834544,
+  "tags": {
+    "layer": "2",
+    "name": "Bund Garden",
+    "name:mr": "बंड गार्डन",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340649,
+  "lat": 18.5405933,
+  "lon": 73.8834394,
+  "tags": {
+    "layer": "2",
+    "name": "Bund Garden",
+    "name:mr": "बंड गार्डन",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BUN",
+    "station": "subway",
+    "subway": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q124762850",
+    "wikipedia": "en:Bund Garden metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340650,
+  "lat": 18.5453203,
+  "lon": 73.8866176,
+  "tags": {
+    "layer": "2",
+    "name": "Yerwada",
+    "name:hi": "येरवडा",
+    "name:mr": "येरवडा",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340651,
+  "lat": 18.5452822,
+  "lon": 73.8866239,
+  "tags": {
+    "layer": "2",
+    "name": "Yerwada",
+    "name:hi": "येरवडा",
+    "name:mr": "येरवडा",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340652,
+  "lat": 18.5453027,
+  "lon": 73.8866211,
+  "tags": {
+    "name": "Yerwada",
+    "name:hi": "येरवडा",
+    "name:mr": "येरवडा",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikipedia": "en:Yerwada metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340653,
+  "lat": 18.5444651,
+  "lon": 73.9056677,
+  "tags": {
+    "layer": "2",
+    "name": "Kalyani Nagar",
+    "name:mr": "कल्याणी नगर",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340654,
+  "lat": 18.5444493,
+  "lon": 73.9057122,
+  "tags": {
+    "layer": "2",
+    "name": "Kalyani Nagar",
+    "name:mr": "कल्याणी नगर",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340655,
+  "lat": 18.5444806,
+  "lon": 73.9056979,
+  "tags": {
+    "name": "Kalyani Nagar",
+    "name:mr": "कल्याणी नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikipedia": "en:Kalyani Nagar metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340656,
+  "lat": 18.5567271,
+  "lon": 73.9081249,
+  "tags": {
+    "layer": "2",
+    "name": "Ramwadi",
+    "name:mr": "रामवाडी",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340657,
+  "lat": 18.5570280,
+  "lon": 73.9085628,
+  "tags": {
+    "name": "Ramwadi",
+    "name:en": "Ramwadi",
+    "name:mr": "रामवाडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikipedia": "en:Ramwadi metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11760955738,
+  "lat": 18.4806742,
+  "lon": 73.9435018,
+  "tags": {
+    "name": "Saswad Road Station",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12211880200,
+  "lat": 18.5213749,
+  "lon": 73.8596235,
+  "tags": {
+    "name": "Kasba Peth कसबा पेठ",
+    "name:en": "Kasba Peth",
+    "name:mr": "कसबा पेठ",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BPO",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q130381226",
+    "wikipedia": "en:Kasba Peth metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 12211960101,
+  "lat": 18.5129189,
+  "lon": 73.8570796,
+  "tags": {
+    "name": "महात्मा फुले मंदाई",
+    "name:en": "Mahatma Phule Mandai",
+    "name:mr": "मंडई",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12211960102,
+  "lat": 18.5129035,
+  "lon": 73.8569526,
+  "tags": {
+    "name": "महात्मा फुले मंदाई",
+    "name:en": "Mahatma Phule Mandai",
+    "name:mr": "मंडई",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12211960112,
+  "lat": 18.5213628,
+  "lon": 73.8596827,
+  "tags": {
+    "name": "कसबा पेठ",
+    "name:en": "Kasba Peth",
+    "name:mr": "कसबा पेठ",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12211960136,
+  "lat": 18.4997302,
+  "lon": 73.8575193,
+  "tags": {
+    "name": "Swargate",
+    "name:en": "Swargate",
+    "name:hi": "स्वारगेट",
+    "name:mr": "स्वारगेट",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12211960138,
+  "lat": 18.4997500,
+  "lon": 73.8574064,
+  "tags": {
+    "name": "Swargate",
+    "name:en": "Swargate",
+    "name:hi": "स्वारगेट",
+    "name:mr": "स्वारगेट",
+    "operator": "MahaMetro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13142480942,
+  "lat": 18.5793346,
+  "lon": 73.7617159,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+    "name:hi": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "name:mr": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Shree Shiv Chhatrapati Sports Complex Mhalunge",
+    "official_name:en": "Shree Shiv Chhatrapati Sports Complex Mhalunge",
+    "official_name:mr": "श्री शिवछत्रपती क्रीड़ा संकुल म्हाळुंगे",
+    "opening_date": "2026",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13570390363,
+  "lat": 18.5283313,
+  "lon": 73.8565587,
+  "tags": {
+    "name": "District Court (Pink Line)",
+    "name:en": "District Court (Pink Line)",
+    "name:mr": "जिल्हा न्यायालय (गुलाबी लाईन)",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13570390374,
+  "lat": 18.5283954,
+  "lon": 73.8560123,
+  "tags": {
+    "name": "District Court (Pink Line)",
+    "name:en": "District Court (Pink Line)",
+    "name:mr": "जिल्हा न्यायालय (गुलाबी लाईन)",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2026",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13570390390,
+  "lat": 18.5305220,
+  "lon": 73.8482633,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Shivajinagar",
+    "name:en": "Shivajinagar",
+    "name:hi": "शिवाजीनगर",
+    "name:mr": "शिवाजीनगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13577039139,
+  "lat": 18.5360862,
+  "lon": 73.8371014,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Bhosalenagar RBI",
+    "name:en": "Bhosalenagar RBI",
+    "name:hi": "भोसलेनगर आरबीआय",
+    "name:mr": "भोसलेनगर आरबीआय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13577039160,
+  "lat": 18.5284992,
+  "lon": 73.8555108,
+  "tags": {
+    "name": "District Court (Pink Line)",
+    "name:en": "District Court (Pink Line)",
+    "name:mr": "जिल्हा न्यायालय (गुलाबी लाईन)",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13585773389,
+  "lat": 18.5549135,
+  "lon": 73.7973778,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Pashan Link Road",
+    "name:en": "Baner Pashan Link Road",
+    "name:hi": "बाणेर पाषाण लिंक रोड",
+    "name:mr": "बाणेर पाषाण लिंक रोड",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13588155901,
+  "lat": 18.5593370,
+  "lon": 73.7901285,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Gaon",
+    "name:en": "Baner Gaon",
+    "name:mr": "बाणेर गाव",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13588155956,
+  "lat": 18.5641740,
+  "lon": 73.7793249,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Balewadi Phata",
+    "name:en": "Balewadi Phata",
+    "name:mr": "बालेवाडी फाटा",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13589699498,
+  "lat": 18.5708015,
+  "lon": 73.7747985,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Balewadi High Street",
+    "name:en": "Balewadi High Street",
+    "name:hi": "बालेवाडी हाय स्ट्रीट",
+    "name:mr": "बालेवाडी हाय स्ट्रीट",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13589705425,
+  "lat": 18.5745938,
+  "lon": 73.7713309,
+  "tags": {
+    "layer": "3",
+    "name": "R K Laxman Museum Balewadi",
+    "name:en": "R K Laxman Museum Balewadi",
+    "name:hi": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "name:mr": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13595321503,
+  "lat": 18.5749988,
+  "lon": 73.7656179,
+  "tags": {
+    "layer": "3",
+    "name": "Mitcon Balewadi",
+    "name:en": "Mitcon Balewadi",
+    "name:hi": "मिटकॉन बालेवाडी",
+    "name:mr": "मिटकॉन बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13595321529,
+  "lat": 18.5801144,
+  "lon": 73.7613751,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+    "name:hi": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "name:mr": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Shree Shiv Chhatrapati Sports Complex Mhalunge",
+    "official_name:en": "Shree Shiv Chhatrapati Sports Complex Mhalunge",
+    "official_name:mr": "श्री शिवछत्रपती क्रीड़ा संकुल म्हाळुंगे",
+    "opening_date": "2026",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13595321555,
+  "lat": 18.5907562,
+  "lon": 73.7573631,
+  "tags": {
+    "layer": "3",
+    "name": "Wakad Chowk",
+    "name:en": "Wakad Chowk",
+    "name:hi": "वाकड चौक",
+    "name:mr": "वाकड चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13595366534,
+  "lat": 18.5926843,
+  "lon": 73.7369379,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "name:hi": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "name:mr": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "official_name:en": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "official_name:hi": "श्री शिवछत्रपती शिवाजी महाराज चौक",
+    "official_name:mr": "श्री शिवछत्रपती शिवाजी महाराज चौक",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13595366541,
+  "lat": 18.5910082,
+  "lon": 73.7458375,
+  "tags": {
+    "layer": "3",
+    "name": "Hinjawadi Phase 1",
+    "name:en": "Hinjawadi Phase 1",
+    "name:hi": "हिंजवडी फेज़ १",
+    "name:mr": "हिंजवडी फेज १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase - I",
+    "official_name:en": "Hinjawadi Phase - I",
+    "official_name:hi": "हिंजवडी फेज़ - १",
+    "official_name:mr": "हिंजवडी फेज - १",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13595366544,
+  "lat": 18.5909112,
+  "lon": 73.7467707,
+  "tags": {
+    "layer": "3",
+    "name": "Hinjawadi Phase 1",
+    "name:en": "Hinjawadi Phase 1",
+    "name:hi": "हिंजवडी फेज़ १",
+    "name:mr": "हिंजवडी फेज १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase - I",
+    "official_name:en": "Hinjawadi Phase - I",
+    "official_name:hi": "हिंजवडी फेज़ - १",
+    "official_name:mr": "हिंजवडी फेज - १",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602165640,
+  "lat": 18.5944474,
+  "lon": 73.7282378,
+  "tags": {
+    "name": "Padmabhushan Chowk",
+    "name:en": "Padmabhushan Chowk",
+    "name:hi": "पद्मभूषण चौक",
+    "name:mr": "पद्मभूषण चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602165643,
+  "lat": 18.5945538,
+  "lon": 73.7273371,
+  "tags": {
+    "name": "Padmabhushan Chowk",
+    "name:en": "Padmabhushan Chowk",
+    "name:hi": "पद्मभूषण चौक",
+    "name:mr": "पद्मभूषण चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602165684,
+  "lat": 18.5964805,
+  "lon": 73.7167578,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 1",
+    "name:en": "Hinjawadi Phase 2 Circle 1",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल १",
+    "name:mr": "हिंजवडी फेज २ सर्कल १",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "official_name": "Hinjawadi Phase II - Circle I",
+    "official_name:en": "Hinjawadi Phase II - Circle I",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल १",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल १",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602165689,
+  "lat": 18.5967387,
+  "lon": 73.7176650,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 1",
+    "name:en": "Hinjawadi Phase 2 Circle 1",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल १",
+    "name:mr": "हिंजवडी फेज २ सर्कल १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle I",
+    "official_name:en": "Hinjawadi Phase II - Circle I",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल १",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल १",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602228823,
+  "lat": 18.5939739,
+  "lon": 73.7088332,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 2",
+    "name:en": "Hinjawadi Phase 2 Circle 2",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल २",
+    "name:mr": "हिंजवडी फेज २ सर्कल २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle II",
+    "official_name:en": "Hinjawadi Phase II - Circle II",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल २",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल २",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602228827,
+  "lat": 18.5944289,
+  "lon": 73.7096023,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 2",
+    "name:en": "Hinjawadi Phase 2 Circle 2",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल २",
+    "name:mr": "हिंजवडी फेज २ सर्कल २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle II",
+    "official_name:en": "Hinjawadi Phase II - Circle II",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल २",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल २",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602228857,
+  "lat": 18.5882598,
+  "lon": 73.7032802,
+  "tags": {
+    "layer": "3",
+    "name": "Maan Bus Depot",
+    "name:en": "Maan Bus Depot",
+    "name:hi": "मान बस डेपो",
+    "name:mr": "माण बस डेपो",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13602228861,
+  "lat": 18.5879161,
+  "lon": 73.7024487,
+  "tags": {
+    "layer": "3",
+    "name": "Maan Bus Depot",
+    "name:en": "Maan Bus Depot",
+    "name:hi": "मान बस डेपो",
+    "name:mr": "माण बस डेपो",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13605170902,
+  "lat": 18.5837966,
+  "lon": 73.6944185,
+  "tags": {
+    "layer": "3",
+    "name": "Maan MIDC Circle - Phase 2",
+    "name:en": "Maan MIDC Circle - Phase 2",
+    "name:hi": "माण एमआयडीसी सर्कल - फेज़ २",
+    "name:mr": "मान एमआयडीसी सर्कल - फेज २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Maan MIDC Circle - Phase II",
+    "official_name:en": "Maan MIDC Circle - Phase II",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13605170903,
+  "lat": 18.5842724,
+  "lon": 73.6952527,
+  "tags": {
+    "layer": "3",
+    "name": "Maan MIDC Circle - Phase 2",
+    "name:en": "Maan MIDC Circle - Phase 2",
+    "name:hi": "माण एमआयडीसी सर्कल - फेज़ २",
+    "name:mr": "मान एमआयडीसी सर्कल - फेज २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Maan MIDC Circle - Phase II",
+    "official_name:en": "Maan MIDC Circle - Phase II",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13605170921,
+  "lat": 18.5796786,
+  "lon": 73.6879344,
+  "tags": {
+    "layer": "3",
+    "name": "Maan",
+    "name:en": "Maan",
+    "name:hi": "मान",
+    "name:mr": "माण",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13605170945,
+  "lat": 18.5789130,
+  "lon": 73.6880802,
+  "tags": {
+    "layer": "3",
+    "name": "Maan",
+    "name:en": "Maan",
+    "name:hi": "मान",
+    "name:mr": "माण",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13640060834,
+  "lat": 18.5323977,
+  "lon": 73.8513848,
+  "tags": {
+    "name": "Shivaji Nagar Railway Station",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13644302877,
+  "lat": 18.5622619,
+  "lon": 73.8420825,
+  "tags": {
+    "name": "Khadki",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13644823988,
+  "lat": 18.6482198,
+  "lon": 73.7648994,
+  "tags": {
+    "name": "Akurdi Railway Station",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113362,
+  "lat": 18.5423466,
+  "lon": 73.8271729,
+  "tags": {
+    "layer": "3",
+    "name": "Savitribai Phule Pune University",
+    "name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "network:wikidata": "Q59155700",
+    "official_name": "Savitribal Phule Pune University",
+    "official_name:en": "Savitribal Phule Pune University",
+    "official_name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142019497"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113363,
+  "lat": 18.5463251,
+  "lon": 73.8196654,
+  "tags": {
+    "layer": "3",
+    "name": "Sakal Nagar",
+    "name:en": "Sakal Nagar",
+    "name:mr": "सकाळ नगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142019467"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113364,
+  "lat": 18.5503056,
+  "lon": 73.8082572,
+  "tags": {
+    "layer": "3",
+    "name": "Aundh",
+    "name:en": "Aundh",
+    "name:hi": "औंध",
+    "name:mr": "औंध",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142019387"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113365,
+  "lat": 18.5549554,
+  "lon": 73.7976669,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Pashan Link Road",
+    "name:en": "Baner Pashan Link Road",
+    "name:hi": "बाणेर पाषाण लिंक रोड",
+    "name:mr": "बाणेर पाषाण लिंक रोड",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113366,
+  "lat": 18.5591961,
+  "lon": 73.7905982,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Gaon",
+    "name:en": "Baner Gaon",
+    "name:mr": "बाणेर गाव",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113367,
+  "lat": 18.5641859,
+  "lon": 73.7797665,
+  "tags": {
+    "layer": "3",
+    "name": "Balewadi Phata",
+    "name:en": "Balewadi Phata",
+    "name:mr": "बालेवाडी फाटा",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2026-11-25",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142018889"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113368,
+  "lat": 18.5705120,
+  "lon": 73.7748382,
+  "tags": {
+    "layer": "3",
+    "name": "Balewadi High Street",
+    "name:en": "Balewadi High Street",
+    "name:hi": "बालेवाडी हाय स्ट्रीट",
+    "name:mr": "बालेवाडी हाय स्ट्रीट",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2026-11-25",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142010465"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113369,
+  "lat": 18.5750336,
+  "lon": 73.7660624,
+  "tags": {
+    "layer": "3",
+    "name": "Mitcon Balewadi",
+    "name:en": "Mitcon Balewadi",
+    "name:hi": "मिटकॉन बालेवाडी",
+    "name:mr": "मिटकॉन बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142008919"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113373,
+  "lat": 18.5909665,
+  "lon": 73.7463002,
+  "tags": {
+    "name": "Hinjawadi Phase 1",
+    "name:en": "Hinjawadi Phase 1",
+    "name:hi": "हिंजवडी फेज़ १",
+    "name:mr": "हिंजवडी फेज १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase - I",
+    "official_name:en": "Hinjawadi Phase - I",
+    "official_name:hi": "हिंजवडी फेज़ - १",
+    "official_name:mr": "हिंजवडी फेज - १",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993948"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113374,
+  "lat": 18.5923946,
+  "lon": 73.7373573,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "name:hi": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "name:mr": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993897"
+  }
+},
+{
+  "type": "node",
+  "id": 13647412355,
+  "lat": 18.6391732,
+  "lon": 73.7949314,
+  "tags": {
+    "construction": "yes",
+    "construction:railway": "station",
+    "fixme": "Not precise position yet (2026-03)",
+    "layer": "2",
+    "name": "Chinchwad",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_date": "2029",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650679303,
+  "lat": 18.5670968,
+  "lon": 73.9468370,
+  "tags": {
+    "layer": "2",
+    "name": "Tuljabhavani Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650679304,
+  "lat": 18.5623586,
+  "lon": 73.9378087,
+  "tags": {
+    "layer": "2",
+    "name": "Kharadi Bypass",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13651468960,
+  "lat": 18.5628640,
+  "lon": 73.9284008,
+  "tags": {
+    "layer": "2",
+    "name": "Somnath Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13651468961,
+  "lat": 18.5614823,
+  "lon": 73.9203877,
+  "tags": {
+    "layer": "2",
+    "name": "Viman Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090804,
+  "lat": 18.5026032,
+  "lon": 73.8178150,
+  "tags": {
+    "layer": "2",
+    "name": "Karve Putala",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090805,
+  "lat": 18.5054876,
+  "lon": 73.8242845,
+  "tags": {
+    "layer": "2",
+    "name": "Nal Stop",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090836,
+  "lat": 18.4959875,
+  "lon": 73.8134796,
+  "tags": {
+    "layer": "2",
+    "name": "Dahanukar Colony",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090882,
+  "lat": 18.4880762,
+  "lon": 73.8134605,
+  "tags": {
+    "layer": "2",
+    "name": "Karve Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090903,
+  "lat": 18.4799601,
+  "lon": 73.8055078,
+  "tags": {
+    "layer": "2",
+    "name": "Warje",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090927,
+  "lat": 18.4726158,
+  "lon": 73.8113846,
+  "tags": {
+    "layer": "2",
+    "name": "Daulat Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090944,
+  "lat": 18.4671378,
+  "lon": 73.8179520,
+  "tags": {
+    "layer": "2",
+    "name": "Manik Baug",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654853657,
+  "lat": 18.4549986,
+  "lon": 73.7971430,
+  "tags": {
+    "layer": "2",
+    "name": "Dalvewadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654853672,
+  "lat": 18.4571846,
+  "lon": 73.8028688,
+  "tags": {
+    "layer": "2",
+    "name": "Nanded City",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654853683,
+  "lat": 18.4589198,
+  "lon": 73.8093956,
+  "tags": {
+    "layer": "2",
+    "name": "Dhayari Phata",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857836,
+  "lat": 18.4810557,
+  "lon": 73.8258017,
+  "tags": {
+    "layer": "2",
+    "name": "Hingane Chowk",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857857,
+  "lat": 18.4881031,
+  "lon": 73.8293979,
+  "tags": {
+    "layer": "2",
+    "name": "Rajaram Pul",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857874,
+  "lat": 18.4948750,
+  "lon": 73.8370477,
+  "tags": {
+    "layer": "2",
+    "name": "Deshpande Udyan",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857891,
+  "lat": 18.5008404,
+  "lon": 73.8451802,
+  "tags": {
+    "layer": "2",
+    "name": "Dandekar Pul",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857952,
+  "lat": 18.5007043,
+  "lon": 73.8568717,
+  "tags": {
+    "layer": "2",
+    "name": "Swargate North",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654973659,
+  "lat": 18.5076364,
+  "lon": 73.7866978,
+  "tags": {
+    "layer": "2",
+    "name": "Chandani Chowk",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13658400784,
+  "lat": 18.5502871,
+  "lon": 73.8457857,
+  "tags": {
+    "name": "Range Hills",
+    "public_transport": "stop_position",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13658400785,
+  "lat": 18.5502975,
+  "lon": 73.8458355,
+  "tags": {
+    "name": "Range Hills",
+    "public_transport": "stop_position",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13658400786,
+  "lat": 18.5622512,
+  "lon": 73.8420645,
+  "tags": {
+    "name": "Khadki",
+    "public_transport": "stop_position",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13658400787,
+  "lat": 18.5622741,
+  "lon": 73.8421051,
+  "tags": {
+    "name": "Khadki",
+    "public_transport": "stop_position",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087340,
+  "lat": 18.4877859,
+  "lon": 73.8575177,
+  "tags": {
+    "layer": "-2",
+    "name": "Market Yard",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087365,
+  "lat": 18.4752329,
+  "lon": 73.8562486,
+  "tags": {
+    "layer": "-2",
+    "name": "Bibwewadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087385,
+  "lat": 18.4610069,
+  "lon": 73.8580973,
+  "tags": {
+    "layer": "-2",
+    "name": "Padmavati",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087397,
+  "lat": 18.4532267,
+  "lon": 73.8583793,
+  "tags": {
+    "layer": "-2",
+    "name": "Balaji Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661246197,
+  "lat": 18.5014581,
+  "lon": 73.8696161,
+  "tags": {
+    "layer": "2",
+    "name": "Seven Loves Chowk",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267008,
+  "lat": 18.5027557,
+  "lon": 73.8783694,
+  "tags": {
+    "layer": "2",
+    "name": "Pune Cantonment Board",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267047,
+  "lat": 18.5064646,
+  "lon": 73.8893882,
+  "tags": {
+    "layer": "2",
+    "name": "Race Course",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267070,
+  "lat": 18.5065470,
+  "lon": 73.9005261,
+  "tags": {
+    "layer": "2",
+    "name": "Fatima Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267081,
+  "lat": 18.5063079,
+  "lon": 73.9116278,
+  "tags": {
+    "layer": "2",
+    "name": "Ramtekadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267088,
+  "lat": 18.5036702,
+  "lon": 73.9227746,
+  "tags": {
+    "name": "Hadapsar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230170,
+  "lat": 18.5944867,
+  "lon": 73.7278263,
+  "tags": {
+    "name": "Padmabhushan Chowk",
+    "name:en": "Padmabhushan Chowk",
+    "name:hi": "पद्मभूषण चौक",
+    "name:mr": "पद्मभूषण चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2026",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993804"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230175,
+  "lat": 18.5743428,
+  "lon": 73.7718487,
+  "tags": {
+    "layer": "3",
+    "name": "R K Laxman Museum Balewadi",
+    "name:en": "R K Laxman Museum Balewadi",
+    "name:hi": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "name:mr": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142009629"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230182,
+  "lat": 18.5502571,
+  "lon": 73.8086307,
+  "tags": {
+    "layer": "3",
+    "name": "Aundh",
+    "name:en": "Aundh",
+    "name:hi": "औंध",
+    "name:mr": "औंध",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230183,
+  "lat": 18.5503438,
+  "lon": 73.8078936,
+  "tags": {
+    "layer": "3",
+    "name": "Aundh",
+    "name:en": "Aundh",
+    "name:hi": "औंध",
+    "name:mr": "औंध",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230184,
+  "lat": 18.5462294,
+  "lon": 73.8200064,
+  "tags": {
+    "layer": "3",
+    "name": "Sakal Nagar",
+    "name:en": "Sakal Nagar",
+    "name:mr": "सकाळ नगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230185,
+  "lat": 18.5464180,
+  "lon": 73.8193763,
+  "tags": {
+    "layer": "3",
+    "name": "Sakal Nagar",
+    "name:en": "Sakal Nagar",
+    "name:mr": "सकाळ नगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230186,
+  "lat": 18.5423034,
+  "lon": 73.8275356,
+  "tags": {
+    "layer": "3",
+    "name": "Savitribai Phule Pune University",
+    "name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Savitribal Phule Pune University",
+    "official_name:en": "Savitribal Phule Pune University",
+    "official_name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230187,
+  "lat": 18.5423809,
+  "lon": 73.8268570,
+  "tags": {
+    "layer": "3",
+    "name": "Savitribai Phule Pune University",
+    "name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Savitribal Phule Pune University",
+    "official_name:en": "Savitribal Phule Pune University",
+    "official_name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230188,
+  "lat": 18.5365287,
+  "lon": 73.8364602,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Bhosalenagar RBI",
+    "name:en": "Bhosalenagar RBI",
+    "name:hi": "भोसलेनगर आरबीआय",
+    "name:mr": "भोसलेनगर आरबीआय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230189,
+  "lat": 18.5328441,
+  "lon": 73.8417785,
+  "tags": {
+    "layer": "3",
+    "name": "Agriculture College",
+    "name:en": "Agriculture College",
+    "name:mr": "कृषि महाविद्यालय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230190,
+  "lat": 18.5331728,
+  "lon": 73.8412044,
+  "tags": {
+    "layer": "3",
+    "name": "Agriculture College",
+    "name:en": "Agriculture College",
+    "name:mr": "कृषि महाविद्यालय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2026-11-03",
+    "subway": "yes"
+  }
+}
+
+  ]
+}

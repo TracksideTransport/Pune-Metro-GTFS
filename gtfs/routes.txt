@@ -1,0 +1,4 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color,route_sort_order
+PURPLE,PUNE_METRO,Purple,Purple Line: PCMC - Swargate,1,7B2D8E,FFFFFF,1
+AQUA,PUNE_METRO,Aqua,Aqua Line: Vanaz - Ramwadi,1,00AEEF,000000,2
+PINK,PUNE_METRO,Pink,Pink Line: Maan - District Court,1,F91C91,FFFFFF,3

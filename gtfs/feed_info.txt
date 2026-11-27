@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_url
+Pune Metro GTFS (unofficial),https://www.punemetrorail.org,en,20261127,20271126,2026-11-27,https://www.punemetrorail.org
