@@ -1,11 +1,11 @@
 table_name,field_name,language,translation,record_id,record_sub_id,field_value
 agency,agency_name,mr,पुणे मेट्रो,PUNE_METRO,,
-routes,route_short_name,mr,पर्पल,PURPLE,,
-routes,route_long_name,mr,पर्पल लाईन: पीसीएमसी – स्वारगेट,PURPLE,,
-routes,route_short_name,mr,ॲक्वा,AQUA,,
-routes,route_long_name,mr,ॲक्वा लाईन: वनाज – रामवाडी,AQUA,,
-routes,route_short_name,mr,पिंक,PINK,,
-routes,route_long_name,mr,पिंक लाईन: माण – जिल्हा न्यायालय,PINK,,
+routes,route_short_name,mr,पर्पल लाईन,PURPLE,,
+routes,route_long_name,mr,पीसीएमसी – स्वारगेट,PURPLE,,
+routes,route_short_name,mr,ॲक्वा लाईन,AQUA,,
+routes,route_long_name,mr,वनाज – रामवाडी,AQUA,,
+routes,route_short_name,mr,पिंक लाईन,PINK,,
+routes,route_long_name,mr,माण – जिल्हा न्यायालय,PINK,,
 trips,trip_headsign,mr,स्वारगेट,,,Swargate
 trips,trip_headsign,mr,पीसीएमसी,,,PCMC
 trips,trip_headsign,mr,रामवाडी,,,Ramwadi

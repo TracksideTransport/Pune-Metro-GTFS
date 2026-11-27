@@ -29,6 +29,7 @@ Refresh OSM extracts: `python3 scripts/fetch_osm.py`.
 * **Fares** use GTFS Fares v1 (zones per station, so through-journeys across District Court are covered). The Purple/Aqua matrix is not perfectly symmetric as printed: 11 ordered pairs differ by direction and are kept as printed. Bopodi→District Court is 20 in the Purple column and 25 in the Aqua column of the source; the Purple value (20) is used.
 * **Pink fares are derived, not read from the chart image.** Slabs ≤2 km ₹12, ≤4 km ₹25, ≤8 km ₹37, ≤12 km ₹43, ≤18 km ₹49, else ₹62, applied to distance along the OSM track. They reproduce every chart cell that was checked by eye; 24 station pairs lie within 150 m of a slab edge (`data/pink_fare_borderline_pairs.json`) and could differ from the printed chart. No fares exist between Pink and Purple/Aqua stations (none published).
 * Shapes are the OSM route-relation geometry (single alignment reused for both directions). Stitched lengths: Purple 16.6 km (official 17.5), Aqua 14.56 km (14.5), Pink 22.7 km (23.3).
+* OpenStreetMap is listed in `attributions.txt` as `is_producer` because GTFS requires a role; it supplied the source geometry and coordinates, it did not produce this feed.
 * Station names follow the official fare chart; RTO Pune is also signed "Mangalwar Peth" in OSM.
 
 ## Marathi

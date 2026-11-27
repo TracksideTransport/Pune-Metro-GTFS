@@ -56,9 +56,9 @@ STATIONS = {
     ],
 }
 ROUTES = {  # id: (osm relation Maan->.. / PCMC->.. / Vanaz->.., short, long, colour, text)
-    "PURPLE": (13917123, "Purple", "Purple Line: PCMC - Swargate", "7B2D8E", "FFFFFF"),
-    "AQUA": (13916710, "Aqua", "Aqua Line: Vanaz - Ramwadi", "00AEEF", "000000"),
-    "PINK": (21872220, "Pink", "Pink Line: Maan - District Court", "F91C91", "FFFFFF"),
+    "PURPLE": (13917123, "Purple Line", "PCMC - Swargate", "7B2D8E", "FFFFFF"),
+    "AQUA": (13916710, "Aqua Line", "Vanaz - Ramwadi", "00AEEF", "000000"),
+    "PINK": (21872220, "Pink Line", "Maan - District Court", "F91C91", "FFFFFF"),
 }
 DC_PARENT, DC_CHILDREN = "CVC", ("CVC_PU", "CVC_AQ", "CVC_PK")
 SERVICE_ID = "DAILY"
@@ -297,11 +297,11 @@ for s in stops:
     if s["stop_desc"]:
         add("stops", "stop_desc", MR["stop_desc"][s["stop_id"]], s["stop_id"])
 write("translations.txt", ["table_name", "field_name", "language", "translation", "record_id", "record_sub_id", "field_value"], tr)
-write("attributions.txt", ["attribution_id", "organization_name", "is_producer", "is_operator", "is_authority", "is_data_source", "attribution_url"],
+write("attributions.txt", ["attribution_id", "organization_name", "is_producer", "is_operator", "is_authority", "attribution_url"],
       [{"attribution_id": "osm", "organization_name": "OpenStreetMap contributors (track geometry and station coordinates, ODbL)",
-        "is_producer": 0, "is_operator": 0, "is_authority": 0, "is_data_source": 1, "attribution_url": "https://www.openstreetmap.org/copyright"},
+        "is_producer": 1, "is_operator": 0, "is_authority": 0, "attribution_url": "https://www.openstreetmap.org/copyright"},
        {"attribution_id": "mahametro", "organization_name": "Pune Metro (timetables and fare charts)", "is_producer": 0,
-        "is_operator": 1, "is_authority": 0, "is_data_source": 1, "attribution_url": "https://www.punemetrorail.org"}])
+        "is_operator": 1, "is_authority": 0, "attribution_url": "https://www.punemetrorail.org"}])
 write("feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "default_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
       [{"feed_publisher_name": "Pune Metro GTFS (unofficial)", "feed_publisher_url": "https://www.punemetrorail.org",
         "feed_lang": "en", "default_lang": "en", "feed_start_date": FEED_START, "feed_end_date": FEED_END, "feed_version": "2026-11-27",
