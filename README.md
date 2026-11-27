@@ -6,6 +6,7 @@ Unofficial static GTFS feed for Pune Metro (Purple, Aqua and Pink lines). No GTF
 * 3 routes · 53 stops (52 platform stops + the District Court parent station) · 781 trips · fares for every station pair (INR).
 
 Rebuild: `python3 scripts/build_gtfs.py && python3 scripts/validate.py` (standard library only).
+CI (`.github/workflows/validate.yml`) rebuilds the feed and fails if the committed `gtfs/`/zip are stale, runs `scripts/validate.py`, and runs the MobilityData GTFS Validator (fails on errors; warnings are listed in the log and the uploaded report).
 Refresh OSM extracts: `python3 scripts/fetch_osm.py`.
 
 ## Sources

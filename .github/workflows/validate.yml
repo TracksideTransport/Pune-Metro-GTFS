@@ -1,0 +1,69 @@
+name: Validate GTFS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GTFS_VALIDATOR_VERSION: 7.1.0
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Committed zip matches gtfs/
+        run: |
+          mkdir /tmp/zip && unzip -q pune-metro-gtfs.zip -d /tmp/zip
+          diff -r /tmp/zip gtfs
+
+      - name: Rebuild from data/ and check nothing changed
+        run: |
+          python3 scripts/build_gtfs.py
+          git diff --exit-code -- gtfs data \
+            || { echo "::error::Committed feed is out of date. Run scripts/build_gtfs.py and commit the result."; exit 1; }
+          rm -rf /tmp/zip && mkdir /tmp/zip && unzip -q pune-metro-gtfs.zip -d /tmp/zip
+          diff -r /tmp/zip gtfs
+
+      - name: Project sanity checks
+        run: python3 scripts/validate.py
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: MobilityData GTFS Validator
+        run: |
+          curl -fsSL -o gtfs-validator.jar \
+            "https://github.com/MobilityData/gtfs-validator/releases/download/v${GTFS_VALIDATOR_VERSION}/gtfs-validator-${GTFS_VALIDATOR_VERSION}-cli.jar"
+          java -jar gtfs-validator.jar --input pune-metro-gtfs.zip --output_base validator-report
+          python3 - <<'PY'
+          import json
+          r = json.load(open("validator-report/report.json"))
+          by = {}
+          for n in r["notices"]:
+              by.setdefault(n["severity"], []).append(f'{n["code"]} x{n["totalNotices"]}')
+          for sev in ("ERROR", "WARNING", "INFO"):
+              print(f"{sev}: {', '.join(by.get(sev, [])) or 'none'}")
+          raise SystemExit(1 if by.get("ERROR") else 0)
+          PY
+
+      - name: Upload validator report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gtfs-validator-report
+          path: validator-report/
+          if-no-files-found: ignore
