@@ -305,7 +305,7 @@ write("attributions.txt", ["attribution_id", "organization_name", "is_producer",
         "is_producer": 0, "is_operator": 1, "is_authority": 0, "attribution_url": "https://punerimetro.in"}])
 write("feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "default_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
       [{"feed_publisher_name": "Pune Metro GTFS (unofficial)", "feed_publisher_url": "https://github.com/TracksideTransport/Pune-Metro-GTFS",
-        "feed_lang": "en", "default_lang": "en", "feed_start_date": FEED_START, "feed_end_date": FEED_END, "feed_version": "2026-11-27.1",
+        "feed_lang": "en", "default_lang": "en", "feed_start_date": FEED_START, "feed_end_date": FEED_END, "feed_version": "2026-11-27.2",
         "feed_contact_url": "https://github.com/TracksideTransport/Pune-Metro-GTFS/issues"}])
 
 with zipfile.ZipFile(ROOT / "pune-metro-gtfs.zip", "w", zipfile.ZIP_DEFLATED) as z:
