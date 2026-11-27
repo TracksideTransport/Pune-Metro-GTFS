@@ -30,5 +30,12 @@ Refresh OSM extracts: `python3 scripts/fetch_osm.py`.
 * Shapes are the OSM route-relation geometry (single alignment reused for both directions). Stitched lengths: Purple 16.6 km (official 17.5), Aqua 14.56 km (14.5), Pink 22.7 km (23.3).
 * Station names follow the official fare chart; RTO Pune is also signed "Mangalwar Peth" in OSM.
 
+## Marathi
+`translations.txt` carries Marathi (`mr`) for the agency, routes, headsigns, all stop names and stop descriptions (71 rows). English stays the default text (`feed_info.default_lang = en`). The text lives in `data/translations_mr.json`, with a `source` per stop:
+* `pink_fare_chart` (22 stops): the official Marathi printed on the Pink Line fare chart.
+* `osm` (23 stops): the `name:mr` tag in OpenStreetMap. Community-edited, not checked against operator signage.
+* `manual` (7 stops): added by hand. Please verify: Nashik Phata "(भोसरी)" suffix, Khadki (खडकी, no OSM Marathi name), RTO Pune (आरटीओ पुणे, a transliteration; OSM labels this station Mangalwar Peth), Pune Railway Station, and the three District Court platforms (shared name).
+* Line names (पर्पल / ॲक्वा / पिंक लाईन) are transliterations of the English branding, not taken from an official Marathi source.
+
 ## License
 Open Data Commons Open Database License (ODbL) 1.0, see `LICENSE`. This is required for the OpenStreetMap-derived shapes and station coordinates (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright), so attribute OpenStreetMap when you use the feed. Timetable and fare facts come from Pune Metro's published material; the ODbL here covers this compilation and does not claim rights over the operator's own content.

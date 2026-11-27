@@ -1,0 +1,246 @@
+{
+ "_note": "Marathi text for translations.txt. 'source': pink_fare_chart = official Marathi on the Pink Line fare chart; osm = OSM name:mr tag; manual = added by hand (verify). Edit here, then rebuild.",
+ "agency_name": "पुणे मेट्रो",
+ "routes": {
+  "PURPLE": {
+   "short": "पर्पल",
+   "long": "पर्पल लाईन: पीसीएमसी – स्वारगेट"
+  },
+  "AQUA": {
+   "short": "ॲक्वा",
+   "long": "ॲक्वा लाईन: वनाज – रामवाडी"
+  },
+  "PINK": {
+   "short": "पिंक",
+   "long": "पिंक लाईन: माण – जिल्हा न्यायालय"
+  }
+ },
+ "headsigns": {
+  "Swargate": "स्वारगेट",
+  "PCMC": "पीसीएमसी",
+  "Ramwadi": "रामवाडी",
+  "Vanaz": "वनाज",
+  "District Court": "जिल्हा न्यायालय",
+  "Maan": "माण"
+ },
+ "stops": {
+  "PIM": {
+   "name": "पिंपरी-चिंचवड मनपा भवन",
+   "source": "osm"
+  },
+  "STG": {
+   "name": "संत तुकाराम नगर",
+   "source": "osm"
+  },
+  "BHO": {
+   "name": "नाशिक फाटा (भोसरी)",
+   "source": "manual"
+  },
+  "KWA": {
+   "name": "कासारवाडी",
+   "source": "osm"
+  },
+  "PGD": {
+   "name": "फुगेवाडी",
+   "source": "osm"
+  },
+  "DDI": {
+   "name": "दापोडी",
+   "source": "osm"
+  },
+  "BPI": {
+   "name": "बोपोडी",
+   "source": "osm"
+  },
+  "KHK": {
+   "name": "खडकी",
+   "source": "manual"
+  },
+  "SJO": {
+   "name": "शिवाजी नगर",
+   "source": "osm"
+  },
+  "CVC_PU": {
+   "name": "जिल्हा न्यायालय",
+   "source": "manual"
+  },
+  "BPD": {
+   "name": "कसबा पेठ",
+   "source": "osm"
+  },
+  "MNA": {
+   "name": "महात्मा फुले मंदाई",
+   "source": "osm"
+  },
+  "SGT": {
+   "name": "स्वारगेट",
+   "source": "osm"
+  },
+  "VNZ": {
+   "name": "वनाज",
+   "source": "osm"
+  },
+  "AND": {
+   "name": "आनंदनगर",
+   "source": "osm"
+  },
+  "ICY": {
+   "name": "पौड फाटा",
+   "source": "osm"
+  },
+  "NST": {
+   "name": "एसएनडीटी कॉलेज",
+   "source": "osm"
+  },
+  "GWC": {
+   "name": "गरवारे महाविद्यालय",
+   "source": "osm"
+  },
+  "DGK": {
+   "name": "डेक्कन जिमखाना",
+   "source": "osm"
+  },
+  "SAN": {
+   "name": "छत्रपती संभाजी उद्यान",
+   "source": "osm"
+  },
+  "PMC": {
+   "name": "पुणे मनपा स्थानक",
+   "source": "osm"
+  },
+  "CVC_AQ": {
+   "name": "जिल्हा न्यायालय",
+   "source": "manual"
+  },
+  "MGA": {
+   "name": "आरटीओ पुणे",
+   "source": "manual"
+  },
+  "PRS": {
+   "name": "पुणे रेल्वे स्टेशन",
+   "source": "manual"
+  },
+  "RUC": {
+   "name": "रुबी हॉल क्लिनिक",
+   "source": "osm"
+  },
+  "BUN": {
+   "name": "बंड गार्डन",
+   "source": "osm"
+  },
+  "YER": {
+   "name": "येरवडा",
+   "source": "osm"
+  },
+  "KNA": {
+   "name": "कल्याणी नगर",
+   "source": "osm"
+  },
+  "RAW": {
+   "name": "रामवाडी",
+   "source": "osm"
+  },
+  "MAN": {
+   "name": "माण",
+   "source": "pink_fare_chart"
+  },
+  "MDC": {
+   "name": "माण एमआयडीसी सर्कल, फेज - २",
+   "source": "pink_fare_chart"
+  },
+  "MBD": {
+   "name": "माण बस डेपो",
+   "source": "pink_fare_chart"
+  },
+  "HC2": {
+   "name": "हिंजवडी फेज - २, सर्कल - २",
+   "source": "pink_fare_chart"
+  },
+  "HC1": {
+   "name": "हिंजवडी फेज - २, सर्कल - १",
+   "source": "pink_fare_chart"
+  },
+  "PBC": {
+   "name": "पद्मभूषण चौक",
+   "source": "pink_fare_chart"
+  },
+  "SSM": {
+   "name": "श्री शिवछत्रपती शिवाजी महाराज चौक, हिंजवडी",
+   "source": "pink_fare_chart"
+  },
+  "HP1": {
+   "name": "हिंजवडी फेज - १",
+   "source": "pink_fare_chart"
+  },
+  "WKC": {
+   "name": "वाकड चौक",
+   "source": "pink_fare_chart"
+  },
+  "SSC": {
+   "name": "श्री शिवछत्रपती क्रीडासंकुल, म्हाळुंगे",
+   "source": "pink_fare_chart"
+  },
+  "MIT": {
+   "name": "मिटकॉन बालेवाडी",
+   "source": "pink_fare_chart"
+  },
+  "RKL": {
+   "name": "आर. के. लक्ष्मण म्युझियम बालेवाडी",
+   "source": "pink_fare_chart"
+  },
+  "BHS": {
+   "name": "बालेवाडी हायस्ट्रीट",
+   "source": "pink_fare_chart"
+  },
+  "BPH": {
+   "name": "बालेवाडी फाटा",
+   "source": "pink_fare_chart"
+  },
+  "BGN": {
+   "name": "बाणेर गाव",
+   "source": "pink_fare_chart"
+  },
+  "BPL": {
+   "name": "बाणेर पाषाण लिंक रोड",
+   "source": "pink_fare_chart"
+  },
+  "AUN": {
+   "name": "औंध",
+   "source": "pink_fare_chart"
+  },
+  "SKN": {
+   "name": "सकाळनगर",
+   "source": "pink_fare_chart"
+  },
+  "SPP": {
+   "name": "सावित्रीबाई फुले पुणे विद्यापीठ",
+   "source": "pink_fare_chart"
+  },
+  "RBI": {
+   "name": "भोसलेनगर – आरबीआई",
+   "source": "pink_fare_chart"
+  },
+  "AGC": {
+   "name": "कृषी महाविद्यालय",
+   "source": "pink_fare_chart"
+  },
+  "SJN": {
+   "name": "शिवाजीनगर",
+   "source": "pink_fare_chart"
+  },
+  "CVC_PK": {
+   "name": "जिल्हा न्यायालय",
+   "source": "manual"
+  }
+ },
+ "parent_station": {
+  "CVC": "जिल्हा न्यायालय"
+ },
+ "stop_desc": {
+  "CVC": "इंटरचेंज: पर्पल, ॲक्वा आणि पिंक लाईन",
+  "CVC_PU": "पर्पल लाईन प्लॅटफॉर्म",
+  "CVC_AQ": "ॲक्वा लाईन प्लॅटफॉर्म",
+  "CVC_PK": "पिंक लाईन प्लॅटफॉर्म",
+  "MGA": "मंगळवार पेठ म्हणूनही ओळखले जाते"
+ }
+}

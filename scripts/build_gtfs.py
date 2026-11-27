@@ -279,14 +279,32 @@ for (o, d), p in sorted(fares.items()):
     seen.add(key)
     rules.append({"fare_id": f"INR_{p}", "route_id": "", "origin_id": key[0], "destination_id": key[1]})
 write("fare_rules.txt", ["fare_id", "route_id", "origin_id", "destination_id"], rules)
+# Marathi translations (data/translations_mr.json is the editable source)
+MR = json.load(open(DATA / "translations_mr.json", encoding="utf-8"))
+tr = []
+def add(table, field, text, record_id="", field_value=""):
+    tr.append({"table_name": table, "field_name": field, "language": "mr", "translation": text,
+               "record_id": record_id, "record_sub_id": "", "field_value": field_value})
+add("agency", "agency_name", MR["agency_name"], "PUNE_METRO")
+for rid, v in MR["routes"].items():
+    add("routes", "route_short_name", v["short"], rid)
+    add("routes", "route_long_name", v["long"], rid)
+for en, mr in MR["headsigns"].items():
+    add("trips", "trip_headsign", mr, field_value=en)
+all_stop_names = {**{k: v["name"] for k, v in MR["stops"].items()}, **MR["parent_station"]}
+for s in stops:
+    add("stops", "stop_name", all_stop_names[s["stop_id"]], s["stop_id"])
+    if s["stop_desc"]:
+        add("stops", "stop_desc", MR["stop_desc"][s["stop_id"]], s["stop_id"])
+write("translations.txt", ["table_name", "field_name", "language", "translation", "record_id", "record_sub_id", "field_value"], tr)
 write("attributions.txt", ["attribution_id", "organization_name", "is_producer", "is_operator", "is_authority", "is_data_source", "attribution_url"],
       [{"attribution_id": "osm", "organization_name": "OpenStreetMap contributors (track geometry and station coordinates, ODbL)",
         "is_producer": 0, "is_operator": 0, "is_authority": 0, "is_data_source": 1, "attribution_url": "https://www.openstreetmap.org/copyright"},
        {"attribution_id": "mahametro", "organization_name": "Pune Metro (timetables and fare charts)", "is_producer": 0,
         "is_operator": 1, "is_authority": 0, "is_data_source": 1, "attribution_url": "https://www.punemetrorail.org"}])
-write("feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
+write("feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "default_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
       [{"feed_publisher_name": "Pune Metro GTFS (unofficial)", "feed_publisher_url": "https://www.punemetrorail.org",
-        "feed_lang": "en", "feed_start_date": FEED_START, "feed_end_date": FEED_END, "feed_version": "2026-11-27",
+        "feed_lang": "en", "default_lang": "en", "feed_start_date": FEED_START, "feed_end_date": FEED_END, "feed_version": "2026-11-27",
         "feed_contact_url": "https://www.punemetrorail.org"}])
 
 with zipfile.ZipFile(ROOT / "pune-metro-gtfs.zip", "w", zipfile.ZIP_DEFLATED) as z:

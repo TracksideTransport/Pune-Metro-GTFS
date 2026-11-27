@@ -74,5 +74,16 @@ spot = {("MAN", "MBD"): 25, ("MDC", "HC2"): 12, ("PIM", "SGT"): 30, ("PIM", "RAW
         ("MAN", "CVC"): 62, ("AUN", "BPL"): 12, ("AUN", "AGC"): 37, ("PIM", "STG"): 15, ("STG", "BHO"): 10}
 for k, v in spot.items(): check(rules.get(k) == v, f"fare spot check {k}: {rules.get(k)} != {v}")
 
+# Marathi translations
+import re
+tr = T("translations.txt")
+dev = re.compile("[\u0900-\u097f]")
+check(all(r["language"] == "mr" and dev.search(r["translation"]) for r in tr), "non-Devanagari Marathi text")
+have = {r["record_id"] for r in tr if r["table_name"] == "stops" and r["field_name"] == "stop_name"}
+check(have == set(stops), f"stops without Marathi name: {set(stops) - have}")
+hs = {r["field_value"] for r in tr if r["field_name"] == "trip_headsign"}
+check({t["trip_headsign"] for t in trips.values()} <= hs, "headsign without Marathi")
+check({r["route_id"] for r in T("routes.txt")} <= {r["record_id"] for r in tr if r["table_name"] == "routes"}, "route without Marathi")
+print("translations:", len(tr), "rows (mr)")
 print("ERRORS:" if errs else "OK: no errors"); [print(" -", e) for e in errs[:30]]
 sys.exit(1 if errs else 0)
