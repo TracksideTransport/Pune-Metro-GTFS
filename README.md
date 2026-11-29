@@ -1,5 +1,7 @@
 # Pune Metro – static GTFS
 
+[![Validate GTFS](https://github.com/TracksideTransport/Pune-Metro-GTFS/actions/workflows/validate.yml/badge.svg)](https://github.com/TracksideTransport/Pune-Metro-GTFS/actions/workflows/validate.yml)
+
 Unofficial static GTFS feed for Pune Metro (Purple, Aqua and Pink lines). No GTFS-Realtime.
 
 * `pune-metro-gtfs.zip` – the feed (also unpacked in `gtfs/`). Valid 2026-11-27 → 2027-11-26.

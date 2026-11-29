@@ -3,14 +3,27 @@ name: Validate GTFS
 on:
   push:
     branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "gtfs/**"
+      - "pune-metro-gtfs.zip"
+      - ".github/workflows/validate.yml"
   pull_request:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "gtfs/**"
+      - "pune-metro-gtfs.zip"
+      - ".github/workflows/validate.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 env:
-  GTFS_VALIDATOR_VERSION: 8.0.1
+  GTFS_VALIDATOR_VERSION: "8.0.1"
 
 jobs:
   validate:
@@ -44,14 +57,33 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: MobilityData GTFS Validator
+      - name: Cache MobilityData GTFS Validator
+        id: cache-validator
+        uses: actions/cache@v4
+        with:
+          path: gtfs-validator.jar
+          key: gtfs-validator-${{ env.GTFS_VALIDATOR_VERSION }}-cli-jar
+
+      - name: Download MobilityData GTFS Validator
+        if: steps.cache-validator.outputs.cache-hit != 'true'
         run: |
           curl -fsSL -o gtfs-validator.jar \
             "https://github.com/MobilityData/gtfs-validator/releases/download/v${GTFS_VALIDATOR_VERSION}/gtfs-validator-${GTFS_VALIDATOR_VERSION}-cli.jar"
-          java -jar gtfs-validator.jar --input pune-metro-gtfs.zip --output_base validator-report
+
+      - name: MobilityData GTFS Validator
+        run: |
+          java -jar gtfs-validator.jar \
+            --input pune-metro-gtfs.zip \
+            --output validator-report \
+            --country_code in
           python3 - <<'PY'
-          import json
-          r = json.load(open("validator-report/report.json"))
+          import json, sys
+          from pathlib import Path
+          path = Path("validator-report/report.json")
+          if not path.is_file():
+              print("::error::validator-report/report.json was not produced")
+              sys.exit(1)
+          r = json.load(path.open())
           by = {}
           for n in r["notices"]:
               by.setdefault(n["severity"], []).append(f'{n["code"]} x{n["totalNotices"]}')
@@ -66,4 +98,4 @@ jobs:
         with:
           name: gtfs-validator-report
           path: validator-report/
-          if-no-files-found: ignore
+          if-no-files-found: error
