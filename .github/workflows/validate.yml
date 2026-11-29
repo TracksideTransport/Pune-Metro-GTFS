@@ -74,7 +74,7 @@ jobs:
         run: |
           java -jar gtfs-validator.jar \
             --input pune-metro-gtfs.zip \
-            --output validator-report \
+            --output_base validator-report \
             --country_code in
           python3 - <<'PY'
           import json, sys
